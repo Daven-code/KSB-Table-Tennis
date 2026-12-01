@@ -7006,5 +7006,13 @@
   "2026:tariq-mahmood": {
     "url": "https://eastlancstt.org.uk/api/result/2026/player/tariq-mahmood",
     "status": "success"
+  },
+  "2026:rob-aindow": {
+    "url": "https://eastlancstt.org.uk/api/result/2026/player/rob-aindow",
+    "status": "success"
+  },
+  "2026:simon-pritchard": {
+    "url": "https://eastlancstt.org.uk/api/result/2026/player/simon-pritchard",
+    "status": "success"
   }
 }
