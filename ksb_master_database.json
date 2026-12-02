@@ -23,9 +23,9 @@
     "currentSeason": 2026,
     "historicalPlayerCount": 138,
     "generatedAt": "2026-09-06T13:18:20.772313+00:00",
-    "lastUpdated": "2026-12-01T11:52:59.891808+00:00",
+    "lastUpdated": "2026-12-02T10:54:38.169652+00:00",
     "livePlayerCount": 70,
-    "liveEncounterCount": 1002
+    "liveEncounterCount": 1011
   },
   "historic": {
     "seasons": {
@@ -33325,7 +33325,7 @@
   "currentSeason": {
     "season": 2026,
     "status": "live",
-    "lastUpdated": "2026-12-01T11:52:58.088635+00:00",
+    "lastUpdated": "2026-12-02T10:54:36.237888+00:00",
     "teams": {
       "ksb-a": {
         "source": "https://eastlancstt.org.uk/api/result/2026/team/ksb-a",
@@ -38125,12 +38125,12 @@
         "players": [
           {
             "name": "Iain Clements",
-            "rank": 765,
+            "rank": 745,
             "slug": "iain-clements"
           },
           {
             "name": "Lee Ash",
-            "rank": 723,
+            "rank": 730,
             "slug": "lee-ash"
           },
           {
@@ -38145,7 +38145,7 @@
           },
           {
             "name": "John Hayhurst",
-            "rank": 941,
+            "rank": 936,
             "slug": "john-hayhurst"
           }
         ],
@@ -38367,11 +38367,11 @@
             "venueName": "Kay Street Baptist Church",
             "venueSlug": "kay-street-baptist-church",
             "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-            "scoreLeft": null,
+            "scoreLeft": 15,
             "teamRightName": "Hyndburn TTC A",
             "teamRightSlug": "hyndburn-ttc-a",
-            "scoreRight": null,
-            "timeFulfilled": null,
+            "scoreRight": 25,
+            "timeFulfilled": 1796202800,
             "weekId": 12
           },
           {
@@ -38617,11 +38617,11 @@
                 "venueName": "Kay Street Baptist Church",
                 "venueSlug": "kay-street-baptist-church",
                 "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-                "scoreLeft": null,
+                "scoreLeft": 15,
                 "teamRightName": "Hyndburn TTC A",
                 "teamRightSlug": "hyndburn-ttc-a",
-                "scoreRight": null,
-                "timeFulfilled": null,
+                "scoreRight": 25,
+                "timeFulfilled": 1796202800,
                 "weekId": 12
               }
             ]
@@ -54902,7 +54902,7 @@
           "id": 690,
           "name": "Iain Clements",
           "slug": "iain-clements",
-          "rank": 765,
+          "rank": 745,
           "phoneMobile": "07503167547",
           "phoneLandline": "",
           "teamId": 98,
@@ -54912,14 +54912,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 15,
+          "played": 18,
           "wins": 3,
           "draws": 0,
-          "losses": 12,
-          "winPercentage": 20.0,
-          "setsWon": 19,
-          "setsLost": 40,
-          "setDifference": -21,
+          "losses": 15,
+          "winPercentage": 16.67,
+          "setsWon": 21,
+          "setsLost": 49,
+          "setDifference": -28,
           "opponents": [
             {
               "name": "Adam Hek",
@@ -54967,6 +54967,24 @@
               "winPercentage": 0.0
             },
             {
+              "name": "Eric Yuan Shi",
+              "slug": "eric-yuan-shi",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Georgia Cockshott",
+              "slug": "georgia_cockshott",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
               "name": "Judith Glover",
               "slug": "judith-glover",
               "played": 1,
@@ -54978,6 +54996,15 @@
             {
               "name": "Keith Cocker",
               "slug": "keith-cocker",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Kelvin Cockshott",
+              "slug": "kelvin-cockshott",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -55284,6 +55311,63 @@
               "playerScore": 3,
               "opponentScore": 2,
               "result": "W",
+              "fixtureKey": null
+            },
+            {
+              "id": 44674,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Iain Clements",
+              "playerLeftSlug": "iain-clements",
+              "playerRightName": "Georgia Cockshott",
+              "playerRightSlug": "georgia_cockshott",
+              "playerRankChangeLeft": -17,
+              "playerRankChangeRight": 26,
+              "player": "Iain Clements",
+              "playerSlug": "iain-clements",
+              "opponent": "Georgia Cockshott",
+              "opponentSlug": "georgia_cockshott",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44676,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Iain Clements",
+              "playerLeftSlug": "iain-clements",
+              "playerRightName": "Eric Yuan Shi",
+              "playerRightSlug": "eric-yuan-shi",
+              "playerRankChangeLeft": -1,
+              "playerRankChangeRight": 2,
+              "player": "Iain Clements",
+              "playerSlug": "iain-clements",
+              "opponent": "Eric Yuan Shi",
+              "opponentSlug": "eric-yuan-shi",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44680,
+              "scoreLeft": 2,
+              "scoreRight": 3,
+              "playerLeftName": "Iain Clements",
+              "playerLeftSlug": "iain-clements",
+              "playerRightName": "Kelvin Cockshott",
+              "playerRightSlug": "kelvin-cockshott",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Iain Clements",
+              "playerSlug": "iain-clements",
+              "opponent": "Kelvin Cockshott",
+              "opponentSlug": "kelvin-cockshott",
+              "playerScore": 2,
+              "opponentScore": 3,
+              "result": "L",
               "fixtureKey": null
             },
             {
@@ -58241,7 +58325,7 @@
           "id": 746,
           "name": "John Hayhurst",
           "slug": "john-hayhurst",
-          "rank": 941,
+          "rank": 936,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 98,
@@ -58251,14 +58335,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 18,
-          "wins": 9,
+          "played": 21,
+          "wins": 10,
           "draws": 0,
-          "losses": 9,
-          "winPercentage": 50.0,
-          "setsWon": 31,
-          "setsLost": 36,
-          "setDifference": -5,
+          "losses": 11,
+          "winPercentage": 47.62,
+          "setsWon": 36,
+          "setsLost": 43,
+          "setDifference": -7,
           "opponents": [
             {
               "name": "Adam Hek",
@@ -58308,6 +58392,15 @@
             {
               "name": "Eric Yuan Shi",
               "slug": "eric-yuan-shi",
+              "played": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 50.0
+            },
+            {
+              "name": "Georgia Cockshott",
+              "slug": "georgia_cockshott",
               "played": 1,
               "wins": 1,
               "draws": 0,
@@ -58353,6 +58446,15 @@
             {
               "name": "Keith Cocker",
               "slug": "keith-cocker",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Kelvin Cockshott",
+              "slug": "kelvin-cockshott",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -58647,6 +58749,63 @@
               "playerSlug": "john-hayhurst",
               "opponent": "Judith Glover",
               "opponentSlug": "judith-glover",
+              "playerScore": 3,
+              "opponentScore": 1,
+              "result": "W",
+              "fixtureKey": null
+            },
+            {
+              "id": 44673,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "John Hayhurst",
+              "playerLeftSlug": "john-hayhurst",
+              "playerRightName": "Eric Yuan Shi",
+              "playerRightSlug": "eric-yuan-shi",
+              "playerRankChangeLeft": -3,
+              "playerRankChangeRight": 5,
+              "player": "John Hayhurst",
+              "playerSlug": "john-hayhurst",
+              "opponent": "Eric Yuan Shi",
+              "opponentSlug": "eric-yuan-shi",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44677,
+              "scoreLeft": 2,
+              "scoreRight": 3,
+              "playerLeftName": "John Hayhurst",
+              "playerLeftSlug": "john-hayhurst",
+              "playerRightName": "Kelvin Cockshott",
+              "playerRightSlug": "kelvin-cockshott",
+              "playerRankChangeLeft": -5,
+              "playerRankChangeRight": 8,
+              "player": "John Hayhurst",
+              "playerSlug": "john-hayhurst",
+              "opponent": "Kelvin Cockshott",
+              "opponentSlug": "kelvin-cockshott",
+              "playerScore": 2,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44682,
+              "scoreLeft": 3,
+              "scoreRight": 1,
+              "playerLeftName": "John Hayhurst",
+              "playerLeftSlug": "john-hayhurst",
+              "playerRightName": "Georgia Cockshott",
+              "playerRightSlug": "georgia_cockshott",
+              "playerRankChangeLeft": 3,
+              "playerRankChangeRight": -2,
+              "player": "John Hayhurst",
+              "playerSlug": "john-hayhurst",
+              "opponent": "Georgia Cockshott",
+              "opponentSlug": "georgia_cockshott",
               "playerScore": 3,
               "opponentScore": 1,
               "result": "W",
@@ -59809,7 +59968,7 @@
           "id": 691,
           "name": "Lee Ash",
           "slug": "lee-ash",
-          "rank": 723,
+          "rank": 730,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 98,
@@ -59819,14 +59978,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 15,
-          "wins": 1,
+          "played": 18,
+          "wins": 2,
           "draws": 0,
-          "losses": 14,
-          "winPercentage": 6.67,
-          "setsWon": 6,
-          "setsLost": 42,
-          "setDifference": -36,
+          "losses": 16,
+          "winPercentage": 11.11,
+          "setsWon": 11,
+          "setsLost": 49,
+          "setDifference": -38,
           "opponents": [
             {
               "name": "Adam Hek",
@@ -59865,6 +60024,24 @@
               "winPercentage": 0.0
             },
             {
+              "name": "Eric Yuan Shi",
+              "slug": "eric-yuan-shi",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Georgia Cockshott",
+              "slug": "georgia_cockshott",
+              "played": 1,
+              "wins": 1,
+              "draws": 0,
+              "losses": 0,
+              "winPercentage": 100.0
+            },
+            {
               "name": "Jackson Boldy",
               "slug": "jackson-boldy",
               "played": 1,
@@ -59885,6 +60062,15 @@
             {
               "name": "James Astle",
               "slug": "james-astle",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Kelvin Cockshott",
+              "slug": "kelvin-cockshott",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -60246,6 +60432,63 @@
               "opponent": "Daniel Vickers",
               "opponentSlug": "daniel-vickers",
               "playerScore": 1,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44675,
+              "scoreLeft": 2,
+              "scoreRight": 3,
+              "playerLeftName": "Lee Ash",
+              "playerLeftSlug": "lee-ash",
+              "playerRightName": "Kelvin Cockshott",
+              "playerRightSlug": "kelvin-cockshott",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Lee Ash",
+              "playerSlug": "lee-ash",
+              "opponent": "Kelvin Cockshott",
+              "opponentSlug": "kelvin-cockshott",
+              "playerScore": 2,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44679,
+              "scoreLeft": 3,
+              "scoreRight": 1,
+              "playerLeftName": "Lee Ash",
+              "playerLeftSlug": "lee-ash",
+              "playerRightName": "Georgia Cockshott",
+              "playerRightSlug": "georgia_cockshott",
+              "playerRankChangeLeft": 9,
+              "playerRankChangeRight": -6,
+              "player": "Lee Ash",
+              "playerSlug": "lee-ash",
+              "opponent": "Georgia Cockshott",
+              "opponentSlug": "georgia_cockshott",
+              "playerScore": 3,
+              "opponentScore": 1,
+              "result": "W",
+              "fixtureKey": null
+            },
+            {
+              "id": 44681,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Lee Ash",
+              "playerLeftSlug": "lee-ash",
+              "playerRightName": "Eric Yuan Shi",
+              "playerRightSlug": "eric-yuan-shi",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Lee Ash",
+              "playerSlug": "lee-ash",
+              "opponent": "Eric Yuan Shi",
+              "opponentSlug": "eric-yuan-shi",
+              "playerScore": 0,
               "opponentScore": 3,
               "result": "L",
               "fixtureKey": null
@@ -80917,6 +81160,63 @@
         "fixtureKey": null
       },
       {
+        "id": 44674,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Iain Clements",
+        "playerLeftSlug": "iain-clements",
+        "playerRightName": "Georgia Cockshott",
+        "playerRightSlug": "georgia_cockshott",
+        "playerRankChangeLeft": -17,
+        "playerRankChangeRight": 26,
+        "player": "Iain Clements",
+        "playerSlug": "iain-clements",
+        "opponent": "Georgia Cockshott",
+        "opponentSlug": "georgia_cockshott",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44676,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Iain Clements",
+        "playerLeftSlug": "iain-clements",
+        "playerRightName": "Eric Yuan Shi",
+        "playerRightSlug": "eric-yuan-shi",
+        "playerRankChangeLeft": -1,
+        "playerRankChangeRight": 2,
+        "player": "Iain Clements",
+        "playerSlug": "iain-clements",
+        "opponent": "Eric Yuan Shi",
+        "opponentSlug": "eric-yuan-shi",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44680,
+        "scoreLeft": 2,
+        "scoreRight": 3,
+        "playerLeftName": "Iain Clements",
+        "playerLeftSlug": "iain-clements",
+        "playerRightName": "Kelvin Cockshott",
+        "playerRightSlug": "kelvin-cockshott",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Iain Clements",
+        "playerSlug": "iain-clements",
+        "opponent": "Kelvin Cockshott",
+        "opponentSlug": "kelvin-cockshott",
+        "playerScore": 2,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
         "id": 44133,
         "scoreLeft": 3,
         "scoreRight": 1,
@@ -83083,6 +83383,63 @@
         "fixtureKey": null
       },
       {
+        "id": 44673,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "John Hayhurst",
+        "playerLeftSlug": "john-hayhurst",
+        "playerRightName": "Eric Yuan Shi",
+        "playerRightSlug": "eric-yuan-shi",
+        "playerRankChangeLeft": -3,
+        "playerRankChangeRight": 5,
+        "player": "John Hayhurst",
+        "playerSlug": "john-hayhurst",
+        "opponent": "Eric Yuan Shi",
+        "opponentSlug": "eric-yuan-shi",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44677,
+        "scoreLeft": 2,
+        "scoreRight": 3,
+        "playerLeftName": "John Hayhurst",
+        "playerLeftSlug": "john-hayhurst",
+        "playerRightName": "Kelvin Cockshott",
+        "playerRightSlug": "kelvin-cockshott",
+        "playerRankChangeLeft": -5,
+        "playerRankChangeRight": 8,
+        "player": "John Hayhurst",
+        "playerSlug": "john-hayhurst",
+        "opponent": "Kelvin Cockshott",
+        "opponentSlug": "kelvin-cockshott",
+        "playerScore": 2,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44682,
+        "scoreLeft": 3,
+        "scoreRight": 1,
+        "playerLeftName": "John Hayhurst",
+        "playerLeftSlug": "john-hayhurst",
+        "playerRightName": "Georgia Cockshott",
+        "playerRightSlug": "georgia_cockshott",
+        "playerRankChangeLeft": 3,
+        "playerRankChangeRight": -2,
+        "player": "John Hayhurst",
+        "playerSlug": "john-hayhurst",
+        "opponent": "Georgia Cockshott",
+        "opponentSlug": "georgia_cockshott",
+        "playerScore": 3,
+        "opponentScore": 1,
+        "result": "W",
+        "fixtureKey": null
+      },
+      {
         "id": 44455,
         "scoreLeft": 3,
         "scoreRight": 1,
@@ -84104,6 +84461,63 @@
         "opponent": "Daniel Vickers",
         "opponentSlug": "daniel-vickers",
         "playerScore": 1,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44675,
+        "scoreLeft": 2,
+        "scoreRight": 3,
+        "playerLeftName": "Lee Ash",
+        "playerLeftSlug": "lee-ash",
+        "playerRightName": "Kelvin Cockshott",
+        "playerRightSlug": "kelvin-cockshott",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Lee Ash",
+        "playerSlug": "lee-ash",
+        "opponent": "Kelvin Cockshott",
+        "opponentSlug": "kelvin-cockshott",
+        "playerScore": 2,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44679,
+        "scoreLeft": 3,
+        "scoreRight": 1,
+        "playerLeftName": "Lee Ash",
+        "playerLeftSlug": "lee-ash",
+        "playerRightName": "Georgia Cockshott",
+        "playerRightSlug": "georgia_cockshott",
+        "playerRankChangeLeft": 9,
+        "playerRankChangeRight": -6,
+        "player": "Lee Ash",
+        "playerSlug": "lee-ash",
+        "opponent": "Georgia Cockshott",
+        "opponentSlug": "georgia_cockshott",
+        "playerScore": 3,
+        "opponentScore": 1,
+        "result": "W",
+        "fixtureKey": null
+      },
+      {
+        "id": 44681,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Lee Ash",
+        "playerLeftSlug": "lee-ash",
+        "playerRightName": "Eric Yuan Shi",
+        "playerRightSlug": "eric-yuan-shi",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Lee Ash",
+        "playerSlug": "lee-ash",
+        "opponent": "Eric Yuan Shi",
+        "opponentSlug": "eric-yuan-shi",
+        "playerScore": 0,
         "opponentScore": 3,
         "result": "L",
         "fixtureKey": null
@@ -93933,11 +94347,11 @@
         "venueName": "Kay Street Baptist Church",
         "venueSlug": "kay-street-baptist-church",
         "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-        "scoreLeft": null,
+        "scoreLeft": 15,
         "teamRightName": "Hyndburn TTC A",
         "teamRightSlug": "hyndburn-ttc-a",
-        "scoreRight": null,
-        "timeFulfilled": null,
+        "scoreRight": 25,
+        "timeFulfilled": 1796202800,
         "weekId": 12
       },
       {
@@ -98395,11 +98809,11 @@
             "venueName": "Kay Street Baptist Church",
             "venueSlug": "kay-street-baptist-church",
             "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-            "scoreLeft": null,
+            "scoreLeft": 15,
             "teamRightName": "Hyndburn TTC A",
             "teamRightSlug": "hyndburn-ttc-a",
-            "scoreRight": null,
-            "timeFulfilled": null,
+            "scoreRight": 25,
+            "timeFulfilled": 1796202800,
             "weekId": 12
           }
         ]
@@ -101240,6 +101654,15 @@
       "first": [
         {
           "p": 1,
+          "t": "Vanguard Jets",
+          "w": 10,
+          "d": 0,
+          "l": 0,
+          "pl": 10,
+          "pts": 250
+        },
+        {
+          "p": 2,
           "t": "Vanguard Phantoms",
           "w": 8,
           "d": 0,
@@ -101248,25 +101671,25 @@
           "pts": 235
         },
         {
-          "p": 2,
-          "t": "Vanguard Jets",
-          "w": 9,
-          "d": 0,
-          "l": 0,
-          "pl": 9,
-          "pts": 227
-        },
-        {
           "p": 3,
           "t": "Past Masters",
           "w": 6,
           "d": 0,
-          "l": 3,
-          "pl": 9,
-          "pts": 185
+          "l": 4,
+          "pl": 10,
+          "pts": 199
         },
         {
           "p": 4,
+          "t": "Burnley Hornets",
+          "w": 5,
+          "d": 0,
+          "l": 5,
+          "pl": 10,
+          "pts": 193
+        },
+        {
+          "p": 5,
           "t": "KSB D",
           "w": 4,
           "d": 0,
@@ -101275,7 +101698,7 @@
           "pts": 179
         },
         {
-          "p": 5,
+          "p": 6,
           "t": "KSB F",
           "w": 7,
           "d": 0,
@@ -101284,31 +101707,22 @@
           "pts": 172
         },
         {
-          "p": 6,
-          "t": "Burnley Hornets",
-          "w": 4,
+          "p": 7,
+          "t": "Misfits",
+          "w": 3,
           "d": 0,
-          "l": 5,
-          "pl": 9,
-          "pts": 169
+          "l": 7,
+          "pl": 10,
+          "pts": 155
         },
         {
-          "p": 7,
+          "p": 8,
           "t": "Vanguard Tornados",
           "w": 3,
           "d": 0,
           "l": 6,
           "pl": 9,
           "pts": 154
-        },
-        {
-          "p": 8,
-          "t": "Misfits",
-          "w": 3,
-          "d": 0,
-          "l": 6,
-          "pl": 9,
-          "pts": 142
         },
         {
           "p": 9,
@@ -101341,6 +101755,15 @@
         },
         {
           "p": 2,
+          "t": "Hyndburn TTC A",
+          "w": 5,
+          "d": 0,
+          "l": 5,
+          "pl": 10,
+          "pts": 210
+        },
+        {
+          "p": 3,
           "t": "KSB Jaguars",
           "w": 7,
           "d": 0,
@@ -101349,22 +101772,13 @@
           "pts": 205
         },
         {
-          "p": 3,
+          "p": 4,
           "t": "KSB Tigers",
           "w": 5,
           "d": 0,
           "l": 5,
           "pl": 10,
           "pts": 196
-        },
-        {
-          "p": 4,
-          "t": "Hyndburn TTC A",
-          "w": 4,
-          "d": 0,
-          "l": 5,
-          "pl": 9,
-          "pts": 185
         },
         {
           "p": 5,
@@ -101386,21 +101800,21 @@
         },
         {
           "p": 7,
+          "t": "KSB G",
+          "w": 4,
+          "d": 0,
+          "l": 6,
+          "pl": 10,
+          "pts": 165
+        },
+        {
+          "p": 8,
           "t": "Burnley Bees",
           "w": 3,
           "d": 0,
           "l": 6,
           "pl": 9,
           "pts": 161
-        },
-        {
-          "p": 8,
-          "t": "KSB G",
-          "w": 4,
-          "d": 0,
-          "l": 5,
-          "pl": 9,
-          "pts": 150
         },
         {
           "p": 9,
@@ -101425,11 +101839,11 @@
         {
           "p": 1,
           "t": "Vanguard Typhoons",
-          "w": 8,
+          "w": 9,
           "d": 0,
           "l": 1,
-          "pl": 9,
-          "pts": 227
+          "pl": 10,
+          "pts": 256
         },
         {
           "p": 2,
@@ -101472,9 +101886,9 @@
           "t": "Burnley Scorpions",
           "w": 7,
           "d": 0,
-          "l": 2,
-          "pl": 9,
-          "pts": 178
+          "l": 3,
+          "pl": 10,
+          "pts": 183
         },
         {
           "p": 7,
@@ -349355,24 +349769,24 @@
         "setDifference": 50
       },
       "currentSeason": {
-        "played": 15,
+        "played": 18,
         "wins": 3,
         "draws": 0,
-        "losses": 12,
-        "winPercentage": 20.0,
-        "setsWon": 19,
-        "setsLost": 40,
-        "setDifference": -21
+        "losses": 15,
+        "winPercentage": 16.67,
+        "setsWon": 21,
+        "setsLost": 49,
+        "setDifference": -28
       },
       "career": {
-        "played": 72,
+        "played": 75,
         "wins": 40,
         "draws": 0,
-        "losses": 32,
-        "setsWon": 149,
-        "setsLost": 120,
-        "winPercentage": 55.56,
-        "setDifference": 29
+        "losses": 35,
+        "setsWon": 151,
+        "setsLost": 129,
+        "winPercentage": 53.33,
+        "setDifference": 22
       },
       "seasons": {
         "2024": {
@@ -351886,7 +352300,7 @@
             "id": 690,
             "name": "Iain Clements",
             "slug": "iain-clements",
-            "rank": 765,
+            "rank": 745,
             "phoneMobile": "07503167547",
             "phoneLandline": "",
             "teamId": 98,
@@ -351896,14 +352310,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 15,
+            "played": 18,
             "wins": 3,
             "draws": 0,
-            "losses": 12,
-            "winPercentage": 20.0,
-            "setsWon": 19,
-            "setsLost": 40,
-            "setDifference": -21,
+            "losses": 15,
+            "winPercentage": 16.67,
+            "setsWon": 21,
+            "setsLost": 49,
+            "setDifference": -28,
             "opponents": [
               {
                 "name": "Adam Hek",
@@ -351951,6 +352365,24 @@
                 "winPercentage": 0.0
               },
               {
+                "name": "Eric Yuan Shi",
+                "slug": "eric-yuan-shi",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Georgia Cockshott",
+                "slug": "georgia_cockshott",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
                 "name": "Judith Glover",
                 "slug": "judith-glover",
                 "played": 1,
@@ -351962,6 +352394,15 @@
               {
                 "name": "Keith Cocker",
                 "slug": "keith-cocker",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Kelvin Cockshott",
+                "slug": "kelvin-cockshott",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -352268,6 +352709,63 @@
                 "playerScore": 3,
                 "opponentScore": 2,
                 "result": "W",
+                "fixtureKey": null
+              },
+              {
+                "id": 44674,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Iain Clements",
+                "playerLeftSlug": "iain-clements",
+                "playerRightName": "Georgia Cockshott",
+                "playerRightSlug": "georgia_cockshott",
+                "playerRankChangeLeft": -17,
+                "playerRankChangeRight": 26,
+                "player": "Iain Clements",
+                "playerSlug": "iain-clements",
+                "opponent": "Georgia Cockshott",
+                "opponentSlug": "georgia_cockshott",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44676,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Iain Clements",
+                "playerLeftSlug": "iain-clements",
+                "playerRightName": "Eric Yuan Shi",
+                "playerRightSlug": "eric-yuan-shi",
+                "playerRankChangeLeft": -1,
+                "playerRankChangeRight": 2,
+                "player": "Iain Clements",
+                "playerSlug": "iain-clements",
+                "opponent": "Eric Yuan Shi",
+                "opponentSlug": "eric-yuan-shi",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44680,
+                "scoreLeft": 2,
+                "scoreRight": 3,
+                "playerLeftName": "Iain Clements",
+                "playerLeftSlug": "iain-clements",
+                "playerRightName": "Kelvin Cockshott",
+                "playerRightSlug": "kelvin-cockshott",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Iain Clements",
+                "playerSlug": "iain-clements",
+                "opponent": "Kelvin Cockshott",
+                "opponentSlug": "kelvin-cockshott",
+                "playerScore": 2,
+                "opponentScore": 3,
+                "result": "L",
                 "fixtureKey": null
               },
               {
@@ -402373,24 +402871,24 @@
         "setDifference": 2
       },
       "currentSeason": {
-        "played": 18,
-        "wins": 9,
+        "played": 21,
+        "wins": 10,
         "draws": 0,
-        "losses": 9,
-        "winPercentage": 50.0,
-        "setsWon": 31,
-        "setsLost": 36,
-        "setDifference": -5
+        "losses": 11,
+        "winPercentage": 47.62,
+        "setsWon": 36,
+        "setsLost": 43,
+        "setDifference": -7
       },
       "career": {
-        "played": 57,
-        "wins": 29,
+        "played": 60,
+        "wins": 30,
         "draws": 0,
-        "losses": 28,
-        "setsWon": 102,
-        "setsLost": 105,
-        "winPercentage": 50.88,
-        "setDifference": -3
+        "losses": 30,
+        "setsWon": 107,
+        "setsLost": 112,
+        "winPercentage": 50.0,
+        "setDifference": -5
       },
       "seasons": {
         "2025": {
@@ -404185,7 +404683,7 @@
             "id": 746,
             "name": "John Hayhurst",
             "slug": "john-hayhurst",
-            "rank": 941,
+            "rank": 936,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 98,
@@ -404195,14 +404693,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 18,
-            "wins": 9,
+            "played": 21,
+            "wins": 10,
             "draws": 0,
-            "losses": 9,
-            "winPercentage": 50.0,
-            "setsWon": 31,
-            "setsLost": 36,
-            "setDifference": -5,
+            "losses": 11,
+            "winPercentage": 47.62,
+            "setsWon": 36,
+            "setsLost": 43,
+            "setDifference": -7,
             "opponents": [
               {
                 "name": "Adam Hek",
@@ -404252,6 +404750,15 @@
               {
                 "name": "Eric Yuan Shi",
                 "slug": "eric-yuan-shi",
+                "played": 2,
+                "wins": 1,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 50.0
+              },
+              {
+                "name": "Georgia Cockshott",
+                "slug": "georgia_cockshott",
                 "played": 1,
                 "wins": 1,
                 "draws": 0,
@@ -404297,6 +404804,15 @@
               {
                 "name": "Keith Cocker",
                 "slug": "keith-cocker",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Kelvin Cockshott",
+                "slug": "kelvin-cockshott",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -404591,6 +405107,63 @@
                 "playerSlug": "john-hayhurst",
                 "opponent": "Judith Glover",
                 "opponentSlug": "judith-glover",
+                "playerScore": 3,
+                "opponentScore": 1,
+                "result": "W",
+                "fixtureKey": null
+              },
+              {
+                "id": 44673,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "John Hayhurst",
+                "playerLeftSlug": "john-hayhurst",
+                "playerRightName": "Eric Yuan Shi",
+                "playerRightSlug": "eric-yuan-shi",
+                "playerRankChangeLeft": -3,
+                "playerRankChangeRight": 5,
+                "player": "John Hayhurst",
+                "playerSlug": "john-hayhurst",
+                "opponent": "Eric Yuan Shi",
+                "opponentSlug": "eric-yuan-shi",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44677,
+                "scoreLeft": 2,
+                "scoreRight": 3,
+                "playerLeftName": "John Hayhurst",
+                "playerLeftSlug": "john-hayhurst",
+                "playerRightName": "Kelvin Cockshott",
+                "playerRightSlug": "kelvin-cockshott",
+                "playerRankChangeLeft": -5,
+                "playerRankChangeRight": 8,
+                "player": "John Hayhurst",
+                "playerSlug": "john-hayhurst",
+                "opponent": "Kelvin Cockshott",
+                "opponentSlug": "kelvin-cockshott",
+                "playerScore": 2,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44682,
+                "scoreLeft": 3,
+                "scoreRight": 1,
+                "playerLeftName": "John Hayhurst",
+                "playerLeftSlug": "john-hayhurst",
+                "playerRightName": "Georgia Cockshott",
+                "playerRightSlug": "georgia_cockshott",
+                "playerRankChangeLeft": 3,
+                "playerRankChangeRight": -2,
+                "player": "John Hayhurst",
+                "playerSlug": "john-hayhurst",
+                "opponent": "Georgia Cockshott",
+                "opponentSlug": "georgia_cockshott",
                 "playerScore": 3,
                 "opponentScore": 1,
                 "result": "W",
@@ -437488,24 +438061,24 @@
         "setDifference": 49
       },
       "currentSeason": {
-        "played": 15,
-        "wins": 1,
+        "played": 18,
+        "wins": 2,
         "draws": 0,
-        "losses": 14,
-        "winPercentage": 6.67,
-        "setsWon": 6,
-        "setsLost": 42,
-        "setDifference": -36
+        "losses": 16,
+        "winPercentage": 11.11,
+        "setsWon": 11,
+        "setsLost": 49,
+        "setDifference": -38
       },
       "career": {
-        "played": 81,
-        "wins": 44,
+        "played": 84,
+        "wins": 45,
         "draws": 0,
-        "losses": 37,
-        "setsWon": 149,
-        "setsLost": 136,
-        "winPercentage": 54.32,
-        "setDifference": 13
+        "losses": 39,
+        "setsWon": 154,
+        "setsLost": 143,
+        "winPercentage": 53.57,
+        "setDifference": 11
       },
       "seasons": {
         "2024": {
@@ -440262,7 +440835,7 @@
             "id": 691,
             "name": "Lee Ash",
             "slug": "lee-ash",
-            "rank": 723,
+            "rank": 730,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 98,
@@ -440272,14 +440845,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 15,
-            "wins": 1,
+            "played": 18,
+            "wins": 2,
             "draws": 0,
-            "losses": 14,
-            "winPercentage": 6.67,
-            "setsWon": 6,
-            "setsLost": 42,
-            "setDifference": -36,
+            "losses": 16,
+            "winPercentage": 11.11,
+            "setsWon": 11,
+            "setsLost": 49,
+            "setDifference": -38,
             "opponents": [
               {
                 "name": "Adam Hek",
@@ -440318,6 +440891,24 @@
                 "winPercentage": 0.0
               },
               {
+                "name": "Eric Yuan Shi",
+                "slug": "eric-yuan-shi",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Georgia Cockshott",
+                "slug": "georgia_cockshott",
+                "played": 1,
+                "wins": 1,
+                "draws": 0,
+                "losses": 0,
+                "winPercentage": 100.0
+              },
+              {
                 "name": "Jackson Boldy",
                 "slug": "jackson-boldy",
                 "played": 1,
@@ -440338,6 +440929,15 @@
               {
                 "name": "James Astle",
                 "slug": "james-astle",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Kelvin Cockshott",
+                "slug": "kelvin-cockshott",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -440699,6 +441299,63 @@
                 "opponent": "Daniel Vickers",
                 "opponentSlug": "daniel-vickers",
                 "playerScore": 1,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44675,
+                "scoreLeft": 2,
+                "scoreRight": 3,
+                "playerLeftName": "Lee Ash",
+                "playerLeftSlug": "lee-ash",
+                "playerRightName": "Kelvin Cockshott",
+                "playerRightSlug": "kelvin-cockshott",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Lee Ash",
+                "playerSlug": "lee-ash",
+                "opponent": "Kelvin Cockshott",
+                "opponentSlug": "kelvin-cockshott",
+                "playerScore": 2,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44679,
+                "scoreLeft": 3,
+                "scoreRight": 1,
+                "playerLeftName": "Lee Ash",
+                "playerLeftSlug": "lee-ash",
+                "playerRightName": "Georgia Cockshott",
+                "playerRightSlug": "georgia_cockshott",
+                "playerRankChangeLeft": 9,
+                "playerRankChangeRight": -6,
+                "player": "Lee Ash",
+                "playerSlug": "lee-ash",
+                "opponent": "Georgia Cockshott",
+                "opponentSlug": "georgia_cockshott",
+                "playerScore": 3,
+                "opponentScore": 1,
+                "result": "W",
+                "fixtureKey": null
+              },
+              {
+                "id": 44681,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Lee Ash",
+                "playerLeftSlug": "lee-ash",
+                "playerRightName": "Eric Yuan Shi",
+                "playerRightSlug": "eric-yuan-shi",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Lee Ash",
+                "playerSlug": "lee-ash",
+                "opponent": "Eric Yuan Shi",
+                "opponentSlug": "eric-yuan-shi",
+                "playerScore": 0,
                 "opponentScore": 3,
                 "result": "L",
                 "fixtureKey": null
