@@ -8,8 +8,11 @@ on:
         required: false
         default: ""
   schedule:
-    # GitHub schedules use UTC. Run every hour at 17 minutes past.
+    # Primary hourly update at :17 UTC.
     - cron: "17 * * * *"
+    # Backup at :47 UTC, in case GitHub misses the primary trigger.
+    # Both use the same existing update/validation/commit process.
+    - cron: "47 * * * *"
 
 permissions:
   contents: write
