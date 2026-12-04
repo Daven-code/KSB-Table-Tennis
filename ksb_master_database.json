@@ -23,7 +23,7 @@
     "currentSeason": 2026,
     "historicalPlayerCount": 138,
     "generatedAt": "2026-09-06T13:18:20.772313+00:00",
-    "lastUpdated": "2026-12-04T08:39:02.113492+00:00",
+    "lastUpdated": "2026-12-04T17:30:13.553749+00:00",
     "livePlayerCount": 70,
     "liveEncounterCount": 1047
   },
@@ -33325,7 +33325,7 @@
   "currentSeason": {
     "season": 2026,
     "status": "live",
-    "lastUpdated": "2026-12-04T08:39:00.850986+00:00",
+    "lastUpdated": "2026-12-04T17:30:11.721323+00:00",
     "teams": {
       "ksb-a": {
         "source": "https://eastlancstt.org.uk/api/result/2026/team/ksb-a",
@@ -103405,11 +103405,11 @@
         {
           "p": 2,
           "t": "Burnley Wasps",
-          "w": 7,
+          "w": 8,
           "d": 0,
           "l": 2,
-          "pl": 9,
-          "pts": 213
+          "pl": 10,
+          "pts": 232
         },
         {
           "p": 3,
@@ -103452,9 +103452,9 @@
           "t": "Burnley Dragon Flies",
           "w": 4,
           "d": 0,
-          "l": 5,
-          "pl": 9,
-          "pts": 163
+          "l": 6,
+          "pl": 10,
+          "pts": 179
         },
         {
           "p": 8,
