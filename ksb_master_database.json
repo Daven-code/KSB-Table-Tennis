@@ -23,7 +23,7 @@
     "currentSeason": 2026,
     "historicalPlayerCount": 138,
     "generatedAt": "2026-09-06T13:18:20.772313+00:00",
-    "lastUpdated": "2026-12-05T09:05:14.171211+00:00",
+    "lastUpdated": "2026-12-05T17:33:15.389696+00:00",
     "livePlayerCount": 70,
     "liveEncounterCount": 1047
   },
@@ -33325,7 +33325,7 @@
   "currentSeason": {
     "season": 2026,
     "status": "live",
-    "lastUpdated": "2026-12-05T09:05:13.212026+00:00",
+    "lastUpdated": "2026-12-05T17:33:14.465738+00:00",
     "teams": {
       "ksb-a": {
         "source": "https://eastlancstt.org.uk/api/result/2026/team/ksb-a",
@@ -103413,30 +103413,30 @@
         },
         {
           "p": 3,
+          "t": "Whalley Merlins",
+          "w": 5,
+          "d": 0,
+          "l": 5,
+          "pl": 10,
+          "pts": 214
+        },
+        {
+          "p": 4,
+          "t": "Hyndburn TTC B",
+          "w": 6,
+          "d": 0,
+          "l": 4,
+          "pl": 10,
+          "pts": 201
+        },
+        {
+          "p": 5,
           "t": "Whalley Harriers",
           "w": 5,
           "d": 0,
           "l": 5,
           "pl": 10,
           "pts": 199
-        },
-        {
-          "p": 4,
-          "t": "Whalley Merlins",
-          "w": 4,
-          "d": 0,
-          "l": 5,
-          "pl": 9,
-          "pts": 191
-        },
-        {
-          "p": 5,
-          "t": "Hyndburn TTC B",
-          "w": 6,
-          "d": 0,
-          "l": 3,
-          "pl": 9,
-          "pts": 188
         },
         {
           "p": 6,
