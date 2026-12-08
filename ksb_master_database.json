@@ -23,9 +23,9 @@
     "currentSeason": 2026,
     "historicalPlayerCount": 138,
     "generatedAt": "2026-09-06T13:18:20.772313+00:00",
-    "lastUpdated": "2026-12-08T07:44:27.544768+00:00",
+    "lastUpdated": "2026-12-08T17:15:30.061793+00:00",
     "livePlayerCount": 70,
-    "liveEncounterCount": 1047
+    "liveEncounterCount": 1065
   },
   "historic": {
     "seasons": {
@@ -33325,7 +33325,7 @@
   "currentSeason": {
     "season": 2026,
     "status": "live",
-    "lastUpdated": "2026-12-08T07:44:26.247599+00:00",
+    "lastUpdated": "2026-12-08T17:15:28.822387+00:00",
     "teams": {
       "ksb-a": {
         "source": "https://eastlancstt.org.uk/api/result/2026/team/ksb-a",
@@ -40509,7 +40509,7 @@
         "players": [
           {
             "name": "Issy Sinkinson",
-            "rank": 233,
+            "rank": 227,
             "slug": "issy-sinkinson"
           },
           {
@@ -40519,12 +40519,12 @@
           },
           {
             "name": "Stanley Smith",
-            "rank": 304,
+            "rank": 297,
             "slug": "stanley-smith"
           },
           {
             "name": "Henry Wright",
-            "rank": 283,
+            "rank": 276,
             "slug": "henry-wright"
           },
           {
@@ -40630,11 +40630,11 @@
             "venueName": "Kay Street Baptist Church",
             "venueSlug": "kay-street-baptist-church",
             "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-            "scoreLeft": null,
+            "scoreLeft": 1,
             "teamRightName": "Burnley Wasps",
             "teamRightSlug": "burnley-wasps",
-            "scoreRight": null,
-            "timeFulfilled": null,
+            "scoreRight": 30,
+            "timeFulfilled": 1796729176,
             "weekId": 13
           },
           {
@@ -41027,11 +41027,11 @@
                 "venueName": "Kay Street Baptist Church",
                 "venueSlug": "kay-street-baptist-church",
                 "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-                "scoreLeft": null,
+                "scoreLeft": 1,
                 "teamRightName": "Burnley Wasps",
                 "teamRightSlug": "burnley-wasps",
-                "scoreRight": null,
-                "timeFulfilled": null,
+                "scoreRight": 30,
+                "timeFulfilled": 1796729176,
                 "weekId": 13
               }
             ]
@@ -41332,7 +41332,7 @@
           },
           {
             "name": "Francis Barker",
-            "rank": 98,
+            "rank": 96,
             "slug": "francis-barker"
           },
           {
@@ -41342,7 +41342,7 @@
           },
           {
             "name": "Thomas Marlow",
-            "rank": 331,
+            "rank": 352,
             "slug": "thomas-marlow"
           },
           {
@@ -41352,7 +41352,7 @@
           },
           {
             "name": "Freya Harter",
-            "rank": 65,
+            "rank": 64,
             "slug": "freya-harter"
           }
         ],
@@ -41588,11 +41588,11 @@
             "venueName": "Vanguard Community Centre",
             "venueSlug": "vanguard-community-centre",
             "venueLocation": "https://maps.app.goo.gl/AREJhykkx7ZJ4nd69",
-            "scoreLeft": null,
+            "scoreLeft": 28,
             "teamRightName": "KSB Leopards (Jun)",
             "teamRightSlug": "ksb-leopards-jun",
-            "scoreRight": null,
-            "timeFulfilled": null,
+            "scoreRight": 3,
+            "timeFulfilled": 1796728388,
             "weekId": 13
           },
           {
@@ -41845,11 +41845,11 @@
                 "venueName": "Vanguard Community Centre",
                 "venueSlug": "vanguard-community-centre",
                 "venueLocation": "https://maps.app.goo.gl/AREJhykkx7ZJ4nd69",
-                "scoreLeft": null,
+                "scoreLeft": 28,
                 "teamRightName": "KSB Leopards (Jun)",
                 "teamRightSlug": "ksb-leopards-jun",
-                "scoreRight": null,
-                "timeFulfilled": null,
+                "scoreRight": 3,
+                "timeFulfilled": 1796728388,
                 "weekId": 13
               }
             ]
@@ -51993,7 +51993,7 @@
           "id": 782,
           "name": "Francis Barker",
           "slug": "francis-barker",
-          "rank": 98,
+          "rank": 96,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 86,
@@ -52003,14 +52003,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 18,
+          "played": 21,
           "wins": 1,
           "draws": 0,
-          "losses": 17,
-          "winPercentage": 5.56,
+          "losses": 20,
+          "winPercentage": 4.76,
           "setsWon": 6,
-          "setsLost": 52,
-          "setDifference": -46,
+          "setsLost": 61,
+          "setDifference": -55,
           "opponents": [
             {
               "name": "Caroline Harris",
@@ -52058,8 +52058,26 @@
               "winPercentage": 0.0
             },
             {
+              "name": "Ian Mills",
+              "slug": "ian-mills",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
               "name": "Issy Sinkinson",
               "slug": "issy-sinkinson",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "James Balmforth",
+              "slug": "james-balmforth",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -52150,6 +52168,15 @@
             {
               "name": "Simon Pritchard",
               "slug": "simon-pritchard",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Stuart Oliver",
+              "slug": "stuart_oliver",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -52504,6 +52531,63 @@
               "playerSlug": "francis-barker",
               "opponent": "Ryan  Feldwicke",
               "opponentSlug": "ryan-feldwicke",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44764,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "Ian Mills",
+              "playerLeftSlug": "ian-mills",
+              "playerRightName": "Francis Barker",
+              "playerRightSlug": "francis-barker",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Francis Barker",
+              "playerSlug": "francis-barker",
+              "opponent": "Ian Mills",
+              "opponentSlug": "ian-mills",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44769,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "Stuart Oliver",
+              "playerLeftSlug": "stuart_oliver",
+              "playerRightName": "Francis Barker",
+              "playerRightSlug": "francis-barker",
+              "playerRankChangeLeft": 3,
+              "playerRankChangeRight": -2,
+              "player": "Francis Barker",
+              "playerSlug": "francis-barker",
+              "opponent": "Stuart Oliver",
+              "opponentSlug": "stuart_oliver",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44772,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "James Balmforth",
+              "playerLeftSlug": "james-balmforth",
+              "playerRightName": "Francis Barker",
+              "playerRightSlug": "francis-barker",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Francis Barker",
+              "playerSlug": "francis-barker",
+              "opponent": "James Balmforth",
+              "opponentSlug": "james-balmforth",
               "playerScore": 0,
               "opponentScore": 3,
               "result": "L",
@@ -53146,7 +53230,7 @@
           "id": 786,
           "name": "Freya Harter",
           "slug": "freya-harter",
-          "rank": 65,
+          "rank": 64,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 86,
@@ -53156,14 +53240,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 9,
+          "played": 12,
           "wins": 1,
           "draws": 0,
-          "losses": 8,
-          "winPercentage": 11.11,
+          "losses": 11,
+          "winPercentage": 8.33,
           "setsWon": 6,
-          "setsLost": 24,
-          "setDifference": -18,
+          "setsLost": 33,
+          "setDifference": -27,
           "opponents": [
             {
               "name": "Alice Hodgkinson",
@@ -53193,8 +53277,26 @@
               "winPercentage": 0.0
             },
             {
+              "name": "Ian Mills",
+              "slug": "ian-mills",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
               "name": "Issy Emberton",
               "slug": "issy-emberton",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "James Balmforth",
+              "slug": "james-balmforth",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -53240,10 +53342,10 @@
             {
               "name": "Stuart Oliver",
               "slug": "stuart_oliver",
-              "played": 1,
+              "played": 2,
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "winPercentage": 0.0
             }
           ],
@@ -53414,6 +53516,63 @@
               "playerSlug": "freya-harter",
               "opponent": "Chris Wilkinson",
               "opponentSlug": "chris_wilkinson",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44765,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "Stuart Oliver",
+              "playerLeftSlug": "stuart_oliver",
+              "playerRightName": "Freya Harter",
+              "playerRightSlug": "freya-harter",
+              "playerRankChangeLeft": 2,
+              "playerRankChangeRight": -1,
+              "player": "Freya Harter",
+              "playerSlug": "freya-harter",
+              "opponent": "Stuart Oliver",
+              "opponentSlug": "stuart_oliver",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44767,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "James Balmforth",
+              "playerLeftSlug": "james-balmforth",
+              "playerRightName": "Freya Harter",
+              "playerRightSlug": "freya-harter",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Freya Harter",
+              "playerSlug": "freya-harter",
+              "opponent": "James Balmforth",
+              "opponentSlug": "james-balmforth",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44770,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "Ian Mills",
+              "playerLeftSlug": "ian-mills",
+              "playerRightName": "Freya Harter",
+              "playerRightSlug": "freya-harter",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Freya Harter",
+              "playerSlug": "freya-harter",
+              "opponent": "Ian Mills",
+              "opponentSlug": "ian-mills",
               "playerScore": 0,
               "opponentScore": 3,
               "result": "L",
@@ -54468,7 +54627,7 @@
           "id": 751,
           "name": "Henry Wright",
           "slug": "henry-wright",
-          "rank": 283,
+          "rank": 276,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 93,
@@ -54478,14 +54637,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 24,
+          "played": 27,
           "wins": 9,
           "draws": 0,
-          "losses": 15,
-          "winPercentage": 37.5,
+          "losses": 18,
+          "winPercentage": 33.33,
           "setsWon": 35,
-          "setsLost": 54,
-          "setDifference": -19,
+          "setsLost": 63,
+          "setDifference": -28,
           "opponents": [
             {
               "name": "Adam Simcock",
@@ -54513,6 +54672,15 @@
               "draws": 0,
               "losses": 0,
               "winPercentage": 100.0
+            },
+            {
+              "name": "Caroline Harris",
+              "slug": "caroline-harris",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
             },
             {
               "name": "Dave Lawrence",
@@ -54614,6 +54782,15 @@
               "winPercentage": 0.0
             },
             {
+              "name": "Michael Carney",
+              "slug": "michael-carney",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
               "name": "Olivia Sanders",
               "slug": "olivia-sanders",
               "played": 1,
@@ -54630,6 +54807,15 @@
               "draws": 0,
               "losses": 0,
               "winPercentage": 100.0
+            },
+            {
+              "name": "Paul Rush",
+              "slug": "paul-rush",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
             },
             {
               "name": "Paulina Gaweda",
@@ -54805,6 +54991,63 @@
               "playerSlug": "henry-wright",
               "opponent": "Martin Astle",
               "opponentSlug": "martin-astle",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44774,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Henry Wright",
+              "playerLeftSlug": "henry-wright",
+              "playerRightName": "Michael Carney",
+              "playerRightSlug": "michael-carney",
+              "playerRankChangeLeft": -3,
+              "playerRankChangeRight": 5,
+              "player": "Henry Wright",
+              "playerSlug": "henry-wright",
+              "opponent": "Michael Carney",
+              "opponentSlug": "michael-carney",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44776,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Henry Wright",
+              "playerLeftSlug": "henry-wright",
+              "playerRightName": "Paul Rush",
+              "playerRightSlug": "paul-rush",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Henry Wright",
+              "playerSlug": "henry-wright",
+              "opponent": "Paul Rush",
+              "opponentSlug": "paul-rush",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44780,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Henry Wright",
+              "playerLeftSlug": "henry-wright",
+              "playerRightName": "Caroline Harris",
+              "playerRightSlug": "caroline-harris",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Henry Wright",
+              "playerSlug": "henry-wright",
+              "opponent": "Caroline Harris",
+              "opponentSlug": "caroline-harris",
               "playerScore": 0,
               "opponentScore": 3,
               "result": "L",
@@ -56813,7 +57056,7 @@
           "id": 629,
           "name": "Issy Sinkinson",
           "slug": "issy-sinkinson",
-          "rank": 233,
+          "rank": 227,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 93,
@@ -56823,14 +57066,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 18,
+          "played": 21,
           "wins": 6,
           "draws": 0,
-          "losses": 12,
-          "winPercentage": 33.33,
-          "setsWon": 21,
-          "setsLost": 38,
-          "setDifference": -17,
+          "losses": 15,
+          "winPercentage": 28.57,
+          "setsWon": 22,
+          "setsLost": 47,
+          "setDifference": -25,
           "opponents": [
             {
               "name": "Adam Simcock",
@@ -56862,10 +57105,10 @@
             {
               "name": "Caroline Harris",
               "slug": "caroline-harris",
-              "played": 1,
+              "played": 2,
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "winPercentage": 0.0
             },
             {
@@ -56923,6 +57166,15 @@
               "winPercentage": 0.0
             },
             {
+              "name": "Michael Carney",
+              "slug": "michael-carney",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
               "name": "Olivia Sanders",
               "slug": "olivia-sanders",
               "played": 1,
@@ -56943,10 +57195,10 @@
             {
               "name": "Paul Rush",
               "slug": "paul-rush",
-              "played": 1,
+              "played": 2,
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "winPercentage": 0.0
             },
             {
@@ -57042,6 +57294,63 @@
               "playerScore": 3,
               "opponentScore": 0,
               "result": "W",
+              "fixtureKey": null
+            },
+            {
+              "id": 44775,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Issy Sinkinson",
+              "playerLeftSlug": "issy-sinkinson",
+              "playerRightName": "Caroline Harris",
+              "playerRightSlug": "caroline-harris",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Issy Sinkinson",
+              "playerSlug": "issy-sinkinson",
+              "opponent": "Caroline Harris",
+              "opponentSlug": "caroline-harris",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44779,
+              "scoreLeft": 1,
+              "scoreRight": 3,
+              "playerLeftName": "Issy Sinkinson",
+              "playerLeftSlug": "issy-sinkinson",
+              "playerRightName": "Michael Carney",
+              "playerRightSlug": "michael-carney",
+              "playerRankChangeLeft": -3,
+              "playerRankChangeRight": 5,
+              "player": "Issy Sinkinson",
+              "playerSlug": "issy-sinkinson",
+              "opponent": "Michael Carney",
+              "opponentSlug": "michael-carney",
+              "playerScore": 1,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44781,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Issy Sinkinson",
+              "playerLeftSlug": "issy-sinkinson",
+              "playerRightName": "Paul Rush",
+              "playerRightSlug": "paul-rush",
+              "playerRankChangeLeft": -1,
+              "playerRankChangeRight": 2,
+              "player": "Issy Sinkinson",
+              "playerSlug": "issy-sinkinson",
+              "opponent": "Paul Rush",
+              "opponentSlug": "paul-rush",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
               "fixtureKey": null
             },
             {
@@ -70755,7 +71064,7 @@
           "id": 701,
           "name": "Stanley Smith",
           "slug": "stanley-smith",
-          "rank": 304,
+          "rank": 297,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 93,
@@ -70765,14 +71074,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 9,
+          "played": 12,
           "wins": 2,
           "draws": 0,
-          "losses": 7,
-          "winPercentage": 22.22,
+          "losses": 10,
+          "winPercentage": 16.67,
           "setsWon": 8,
-          "setsLost": 24,
-          "setDifference": -16,
+          "setsLost": 33,
+          "setDifference": -25,
           "opponents": [
             {
               "name": "Adam Simcock",
@@ -70786,10 +71095,10 @@
             {
               "name": "Caroline Harris",
               "slug": "caroline-harris",
-              "played": 1,
+              "played": 2,
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "winPercentage": 0.0
             },
             {
@@ -70820,12 +71129,21 @@
               "winPercentage": 100.0
             },
             {
-              "name": "Paul Rush",
-              "slug": "paul-rush",
+              "name": "Michael Carney",
+              "slug": "michael-carney",
               "played": 1,
               "wins": 0,
               "draws": 0,
               "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Paul Rush",
+              "slug": "paul-rush",
+              "played": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
               "winPercentage": 0.0
             },
             {
@@ -70912,6 +71230,63 @@
               "playerScore": 3,
               "opponentScore": 2,
               "result": "W",
+              "fixtureKey": null
+            },
+            {
+              "id": 44773,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Stanley Smith",
+              "playerLeftSlug": "stanley-smith",
+              "playerRightName": "Paul Rush",
+              "playerRightSlug": "paul-rush",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Stanley Smith",
+              "playerSlug": "stanley-smith",
+              "opponent": "Paul Rush",
+              "opponentSlug": "paul-rush",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44777,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Stanley Smith",
+              "playerLeftSlug": "stanley-smith",
+              "playerRightName": "Caroline Harris",
+              "playerRightSlug": "caroline-harris",
+              "playerRankChangeLeft": -2,
+              "playerRankChangeRight": 3,
+              "player": "Stanley Smith",
+              "playerSlug": "stanley-smith",
+              "opponent": "Caroline Harris",
+              "opponentSlug": "caroline-harris",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44782,
+              "scoreLeft": 0,
+              "scoreRight": 3,
+              "playerLeftName": "Stanley Smith",
+              "playerLeftSlug": "stanley-smith",
+              "playerRightName": "Michael Carney",
+              "playerRightSlug": "michael-carney",
+              "playerRankChangeLeft": -3,
+              "playerRankChangeRight": 5,
+              "player": "Stanley Smith",
+              "playerSlug": "stanley-smith",
+              "opponent": "Michael Carney",
+              "opponentSlug": "michael-carney",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
               "fixtureKey": null
             },
             {
@@ -72937,7 +73312,7 @@
           "id": 784,
           "name": "Thomas Marlow",
           "slug": "thomas-marlow",
-          "rank": 331,
+          "rank": 352,
           "phoneMobile": "",
           "phoneLandline": "",
           "teamId": 86,
@@ -72947,14 +73322,14 @@
         },
         "team": {},
         "statistics": {
-          "played": 18,
-          "wins": 6,
+          "played": 21,
+          "wins": 7,
           "draws": 0,
-          "losses": 12,
+          "losses": 14,
           "winPercentage": 33.33,
-          "setsWon": 22,
-          "setsLost": 40,
-          "setDifference": -18,
+          "setsWon": 25,
+          "setsLost": 47,
+          "setDifference": -22,
           "opponents": [
             {
               "name": "Atamuno Atamuno",
@@ -73004,6 +73379,24 @@
             {
               "name": "Georgia Cockshott",
               "slug": "georgia_cockshott",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "Ian Mills",
+              "slug": "ian-mills",
+              "played": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "winPercentage": 0.0
+            },
+            {
+              "name": "James Balmforth",
+              "slug": "james-balmforth",
               "played": 1,
               "wins": 0,
               "draws": 0,
@@ -73108,6 +73501,15 @@
               "draws": 0,
               "losses": 1,
               "winPercentage": 0.0
+            },
+            {
+              "name": "Stuart Oliver",
+              "slug": "stuart_oliver",
+              "played": 1,
+              "wins": 1,
+              "draws": 0,
+              "losses": 0,
+              "winPercentage": 100.0
             }
           ],
           "encounters": [
@@ -73394,6 +73796,63 @@
               "playerScore": 1,
               "opponentScore": 3,
               "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44763,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "James Balmforth",
+              "playerLeftSlug": "james-balmforth",
+              "playerRightName": "Thomas Marlow",
+              "playerRightSlug": "thomas-marlow",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Thomas Marlow",
+              "playerSlug": "thomas-marlow",
+              "opponent": "James Balmforth",
+              "opponentSlug": "james-balmforth",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44766,
+              "scoreLeft": 3,
+              "scoreRight": 0,
+              "playerLeftName": "Ian Mills",
+              "playerLeftSlug": "ian-mills",
+              "playerRightName": "Thomas Marlow",
+              "playerRightSlug": "thomas-marlow",
+              "playerRankChangeLeft": 0,
+              "playerRankChangeRight": 0,
+              "player": "Thomas Marlow",
+              "playerSlug": "thomas-marlow",
+              "opponent": "Ian Mills",
+              "opponentSlug": "ian-mills",
+              "playerScore": 0,
+              "opponentScore": 3,
+              "result": "L",
+              "fixtureKey": null
+            },
+            {
+              "id": 44771,
+              "scoreLeft": 1,
+              "scoreRight": 3,
+              "playerLeftName": "Stuart Oliver",
+              "playerLeftSlug": "stuart_oliver",
+              "playerRightName": "Thomas Marlow",
+              "playerRightSlug": "thomas-marlow",
+              "playerRankChangeLeft": -14,
+              "playerRankChangeRight": 21,
+              "player": "Thomas Marlow",
+              "playerSlug": "thomas-marlow",
+              "opponent": "Stuart Oliver",
+              "opponentSlug": "stuart_oliver",
+              "playerScore": 3,
+              "opponentScore": 1,
+              "result": "W",
               "fixtureKey": null
             },
             {
@@ -80380,6 +80839,63 @@
         "fixtureKey": null
       },
       {
+        "id": 44764,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "Ian Mills",
+        "playerLeftSlug": "ian-mills",
+        "playerRightName": "Francis Barker",
+        "playerRightSlug": "francis-barker",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Francis Barker",
+        "playerSlug": "francis-barker",
+        "opponent": "Ian Mills",
+        "opponentSlug": "ian-mills",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44769,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "Stuart Oliver",
+        "playerLeftSlug": "stuart_oliver",
+        "playerRightName": "Francis Barker",
+        "playerRightSlug": "francis-barker",
+        "playerRankChangeLeft": 3,
+        "playerRankChangeRight": -2,
+        "player": "Francis Barker",
+        "playerSlug": "francis-barker",
+        "opponent": "Stuart Oliver",
+        "opponentSlug": "stuart_oliver",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44772,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "James Balmforth",
+        "playerLeftSlug": "james-balmforth",
+        "playerRightName": "Francis Barker",
+        "playerRightSlug": "francis-barker",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Francis Barker",
+        "playerSlug": "francis-barker",
+        "opponent": "James Balmforth",
+        "opponentSlug": "james-balmforth",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
         "id": 44144,
         "scoreLeft": 1,
         "scoreRight": 3,
@@ -80944,6 +81460,63 @@
         "playerSlug": "freya-harter",
         "opponent": "Chris Wilkinson",
         "opponentSlug": "chris_wilkinson",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44765,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "Stuart Oliver",
+        "playerLeftSlug": "stuart_oliver",
+        "playerRightName": "Freya Harter",
+        "playerRightSlug": "freya-harter",
+        "playerRankChangeLeft": 2,
+        "playerRankChangeRight": -1,
+        "player": "Freya Harter",
+        "playerSlug": "freya-harter",
+        "opponent": "Stuart Oliver",
+        "opponentSlug": "stuart_oliver",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44767,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "James Balmforth",
+        "playerLeftSlug": "james-balmforth",
+        "playerRightName": "Freya Harter",
+        "playerRightSlug": "freya-harter",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Freya Harter",
+        "playerSlug": "freya-harter",
+        "opponent": "James Balmforth",
+        "opponentSlug": "james-balmforth",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44770,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "Ian Mills",
+        "playerLeftSlug": "ian-mills",
+        "playerRightName": "Freya Harter",
+        "playerRightSlug": "freya-harter",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Freya Harter",
+        "playerSlug": "freya-harter",
+        "opponent": "Ian Mills",
+        "opponentSlug": "ian-mills",
         "playerScore": 0,
         "opponentScore": 3,
         "result": "L",
@@ -81685,6 +82258,63 @@
         "playerSlug": "henry-wright",
         "opponent": "Martin Astle",
         "opponentSlug": "martin-astle",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44774,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Henry Wright",
+        "playerLeftSlug": "henry-wright",
+        "playerRightName": "Michael Carney",
+        "playerRightSlug": "michael-carney",
+        "playerRankChangeLeft": -3,
+        "playerRankChangeRight": 5,
+        "player": "Henry Wright",
+        "playerSlug": "henry-wright",
+        "opponent": "Michael Carney",
+        "opponentSlug": "michael-carney",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44776,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Henry Wright",
+        "playerLeftSlug": "henry-wright",
+        "playerRightName": "Paul Rush",
+        "playerRightSlug": "paul-rush",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Henry Wright",
+        "playerSlug": "henry-wright",
+        "opponent": "Paul Rush",
+        "opponentSlug": "paul-rush",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44780,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Henry Wright",
+        "playerLeftSlug": "henry-wright",
+        "playerRightName": "Caroline Harris",
+        "playerRightSlug": "caroline-harris",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Henry Wright",
+        "playerSlug": "henry-wright",
+        "opponent": "Caroline Harris",
+        "opponentSlug": "caroline-harris",
         "playerScore": 0,
         "opponentScore": 3,
         "result": "L",
@@ -83170,6 +83800,63 @@
         "playerScore": 3,
         "opponentScore": 0,
         "result": "W",
+        "fixtureKey": null
+      },
+      {
+        "id": 44775,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Issy Sinkinson",
+        "playerLeftSlug": "issy-sinkinson",
+        "playerRightName": "Caroline Harris",
+        "playerRightSlug": "caroline-harris",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Issy Sinkinson",
+        "playerSlug": "issy-sinkinson",
+        "opponent": "Caroline Harris",
+        "opponentSlug": "caroline-harris",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44779,
+        "scoreLeft": 1,
+        "scoreRight": 3,
+        "playerLeftName": "Issy Sinkinson",
+        "playerLeftSlug": "issy-sinkinson",
+        "playerRightName": "Michael Carney",
+        "playerRightSlug": "michael-carney",
+        "playerRankChangeLeft": -3,
+        "playerRankChangeRight": 5,
+        "player": "Issy Sinkinson",
+        "playerSlug": "issy-sinkinson",
+        "opponent": "Michael Carney",
+        "opponentSlug": "michael-carney",
+        "playerScore": 1,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44781,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Issy Sinkinson",
+        "playerLeftSlug": "issy-sinkinson",
+        "playerRightName": "Paul Rush",
+        "playerRightSlug": "paul-rush",
+        "playerRankChangeLeft": -1,
+        "playerRankChangeRight": 2,
+        "player": "Issy Sinkinson",
+        "playerSlug": "issy-sinkinson",
+        "opponent": "Paul Rush",
+        "opponentSlug": "paul-rush",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
         "fixtureKey": null
       },
       {
@@ -92008,6 +92695,63 @@
         "fixtureKey": null
       },
       {
+        "id": 44773,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Stanley Smith",
+        "playerLeftSlug": "stanley-smith",
+        "playerRightName": "Paul Rush",
+        "playerRightSlug": "paul-rush",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Stanley Smith",
+        "playerSlug": "stanley-smith",
+        "opponent": "Paul Rush",
+        "opponentSlug": "paul-rush",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44777,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Stanley Smith",
+        "playerLeftSlug": "stanley-smith",
+        "playerRightName": "Caroline Harris",
+        "playerRightSlug": "caroline-harris",
+        "playerRankChangeLeft": -2,
+        "playerRankChangeRight": 3,
+        "player": "Stanley Smith",
+        "playerSlug": "stanley-smith",
+        "opponent": "Caroline Harris",
+        "opponentSlug": "caroline-harris",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44782,
+        "scoreLeft": 0,
+        "scoreRight": 3,
+        "playerLeftName": "Stanley Smith",
+        "playerLeftSlug": "stanley-smith",
+        "playerRightName": "Michael Carney",
+        "playerRightSlug": "michael-carney",
+        "playerRankChangeLeft": -3,
+        "playerRankChangeRight": 5,
+        "player": "Stanley Smith",
+        "playerSlug": "stanley-smith",
+        "opponent": "Michael Carney",
+        "opponentSlug": "michael-carney",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
         "id": 43975,
         "scoreLeft": 0,
         "scoreRight": 3,
@@ -93601,6 +94345,63 @@
         "playerScore": 1,
         "opponentScore": 3,
         "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44763,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "James Balmforth",
+        "playerLeftSlug": "james-balmforth",
+        "playerRightName": "Thomas Marlow",
+        "playerRightSlug": "thomas-marlow",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Thomas Marlow",
+        "playerSlug": "thomas-marlow",
+        "opponent": "James Balmforth",
+        "opponentSlug": "james-balmforth",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44766,
+        "scoreLeft": 3,
+        "scoreRight": 0,
+        "playerLeftName": "Ian Mills",
+        "playerLeftSlug": "ian-mills",
+        "playerRightName": "Thomas Marlow",
+        "playerRightSlug": "thomas-marlow",
+        "playerRankChangeLeft": 0,
+        "playerRankChangeRight": 0,
+        "player": "Thomas Marlow",
+        "playerSlug": "thomas-marlow",
+        "opponent": "Ian Mills",
+        "opponentSlug": "ian-mills",
+        "playerScore": 0,
+        "opponentScore": 3,
+        "result": "L",
+        "fixtureKey": null
+      },
+      {
+        "id": 44771,
+        "scoreLeft": 1,
+        "scoreRight": 3,
+        "playerLeftName": "Stuart Oliver",
+        "playerLeftSlug": "stuart_oliver",
+        "playerRightName": "Thomas Marlow",
+        "playerRightSlug": "thomas-marlow",
+        "playerRankChangeLeft": -14,
+        "playerRankChangeRight": 21,
+        "player": "Thomas Marlow",
+        "playerSlug": "thomas-marlow",
+        "opponent": "Stuart Oliver",
+        "opponentSlug": "stuart_oliver",
+        "playerScore": 3,
+        "opponentScore": 1,
+        "result": "W",
         "fixtureKey": null
       },
       {
@@ -96534,11 +97335,11 @@
         "venueName": "Kay Street Baptist Church",
         "venueSlug": "kay-street-baptist-church",
         "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-        "scoreLeft": null,
+        "scoreLeft": 1,
         "teamRightName": "Burnley Wasps",
         "teamRightSlug": "burnley-wasps",
-        "scoreRight": null,
-        "timeFulfilled": null,
+        "scoreRight": 30,
+        "timeFulfilled": 1796729176,
         "weekId": 13
       },
       {
@@ -96926,11 +97727,11 @@
         "venueName": "Vanguard Community Centre",
         "venueSlug": "vanguard-community-centre",
         "venueLocation": "https://maps.app.goo.gl/AREJhykkx7ZJ4nd69",
-        "scoreLeft": null,
+        "scoreLeft": 28,
         "teamRightName": "KSB Leopards (Jun)",
         "teamRightSlug": "ksb-leopards-jun",
-        "scoreRight": null,
-        "timeFulfilled": null,
+        "scoreRight": 3,
+        "timeFulfilled": 1796728388,
         "weekId": 13
       },
       {
@@ -101863,11 +102664,11 @@
             "venueName": "Kay Street Baptist Church",
             "venueSlug": "kay-street-baptist-church",
             "venueLocation": "https://maps.app.goo.gl/8Ji4FG42vFkCKJiw6",
-            "scoreLeft": null,
+            "scoreLeft": 1,
             "teamRightName": "Burnley Wasps",
             "teamRightSlug": "burnley-wasps",
-            "scoreRight": null,
-            "timeFulfilled": null,
+            "scoreRight": 30,
+            "timeFulfilled": 1796729176,
             "weekId": 13
           }
         ]
@@ -102355,11 +103156,11 @@
             "venueName": "Vanguard Community Centre",
             "venueSlug": "vanguard-community-centre",
             "venueLocation": "https://maps.app.goo.gl/AREJhykkx7ZJ4nd69",
-            "scoreLeft": null,
+            "scoreLeft": 28,
             "teamRightName": "KSB Leopards (Jun)",
             "teamRightSlug": "ksb-leopards-jun",
-            "scoreRight": null,
-            "timeFulfilled": null,
+            "scoreRight": 3,
+            "timeFulfilled": 1796728388,
             "weekId": 13
           }
         ]
@@ -103212,20 +104013,20 @@
         {
           "p": 1,
           "t": "Vanguard Jets",
-          "w": 10,
+          "w": 11,
           "d": 0,
           "l": 0,
-          "pl": 10,
-          "pts": 250
+          "pl": 11,
+          "pts": 271
         },
         {
           "p": 2,
           "t": "Vanguard Phantoms",
           "w": 8,
           "d": 0,
-          "l": 2,
-          "pl": 10,
-          "pts": 235
+          "l": 3,
+          "pl": 11,
+          "pts": 251
         },
         {
           "p": 3,
@@ -103303,21 +104104,21 @@
       "second": [
         {
           "p": 1,
+          "t": "Hyndburn TTC A",
+          "w": 6,
+          "d": 0,
+          "l": 5,
+          "pl": 11,
+          "pts": 235
+        },
+        {
+          "p": 2,
           "t": "Whalley Ospreys",
           "w": 8,
           "d": 0,
           "l": 1,
           "pl": 9,
           "pts": 211
-        },
-        {
-          "p": 2,
-          "t": "Hyndburn TTC A",
-          "w": 5,
-          "d": 0,
-          "l": 5,
-          "pl": 10,
-          "pts": 210
         },
         {
           "p": 3,
@@ -103375,20 +104176,20 @@
         },
         {
           "p": 9,
+          "t": "Whalley Hawks",
+          "w": 2,
+          "d": 0,
+          "l": 8,
+          "pl": 10,
+          "pts": 142
+        },
+        {
+          "p": 10,
           "t": "Brierfield",
           "w": 2,
           "d": 0,
           "l": 6,
           "pl": 8,
-          "pts": 128
-        },
-        {
-          "p": 10,
-          "t": "Whalley Hawks",
-          "w": 2,
-          "d": 0,
-          "l": 7,
-          "pl": 9,
           "pts": 128
         }
       ],
@@ -103396,20 +104197,20 @@
         {
           "p": 1,
           "t": "Vanguard Typhoons",
-          "w": 9,
+          "w": 10,
           "d": 0,
           "l": 1,
-          "pl": 10,
-          "pts": 256
+          "pl": 11,
+          "pts": 284
         },
         {
           "p": 2,
           "t": "Burnley Wasps",
-          "w": 8,
+          "w": 9,
           "d": 0,
           "l": 2,
-          "pl": 10,
-          "pts": 232
+          "pl": 11,
+          "pts": 262
         },
         {
           "p": 3,
@@ -103461,9 +104262,9 @@
           "t": "KSB Pumas (Jun)",
           "w": 4,
           "d": 0,
-          "l": 6,
-          "pl": 10,
-          "pts": 144
+          "l": 7,
+          "pl": 11,
+          "pts": 145
         },
         {
           "p": 9,
@@ -103479,9 +104280,9 @@
           "t": "KSB Leopards (Jun)",
           "w": 0,
           "d": 0,
-          "l": 10,
-          "pl": 10,
-          "pts": 53
+          "l": 11,
+          "pl": 11,
+          "pts": 56
         }
       ]
     },
@@ -349528,24 +350329,24 @@
         "setDifference": -61
       },
       "currentSeason": {
-        "played": 24,
+        "played": 27,
         "wins": 9,
         "draws": 0,
-        "losses": 15,
-        "winPercentage": 37.5,
+        "losses": 18,
+        "winPercentage": 33.33,
         "setsWon": 35,
-        "setsLost": 54,
-        "setDifference": -19
+        "setsLost": 63,
+        "setDifference": -28
       },
       "career": {
-        "played": 45,
+        "played": 48,
         "wins": 9,
         "draws": 0,
-        "losses": 36,
+        "losses": 39,
         "setsWon": 37,
-        "setsLost": 117,
-        "winPercentage": 20.0,
-        "setDifference": -80
+        "setsLost": 126,
+        "winPercentage": 18.75,
+        "setDifference": -89
       },
       "seasons": {
         "2025": {
@@ -350881,7 +351682,7 @@
             "id": 751,
             "name": "Henry Wright",
             "slug": "henry-wright",
-            "rank": 283,
+            "rank": 276,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 93,
@@ -350891,14 +351692,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 24,
+            "played": 27,
             "wins": 9,
             "draws": 0,
-            "losses": 15,
-            "winPercentage": 37.5,
+            "losses": 18,
+            "winPercentage": 33.33,
             "setsWon": 35,
-            "setsLost": 54,
-            "setDifference": -19,
+            "setsLost": 63,
+            "setDifference": -28,
             "opponents": [
               {
                 "name": "Adam Simcock",
@@ -350926,6 +351727,15 @@
                 "draws": 0,
                 "losses": 0,
                 "winPercentage": 100.0
+              },
+              {
+                "name": "Caroline Harris",
+                "slug": "caroline-harris",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
               },
               {
                 "name": "Dave Lawrence",
@@ -351027,6 +351837,15 @@
                 "winPercentage": 0.0
               },
               {
+                "name": "Michael Carney",
+                "slug": "michael-carney",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
                 "name": "Olivia Sanders",
                 "slug": "olivia-sanders",
                 "played": 1,
@@ -351043,6 +351862,15 @@
                 "draws": 0,
                 "losses": 0,
                 "winPercentage": 100.0
+              },
+              {
+                "name": "Paul Rush",
+                "slug": "paul-rush",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
               },
               {
                 "name": "Paulina Gaweda",
@@ -351218,6 +352046,63 @@
                 "playerSlug": "henry-wright",
                 "opponent": "Martin Astle",
                 "opponentSlug": "martin-astle",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44774,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Henry Wright",
+                "playerLeftSlug": "henry-wright",
+                "playerRightName": "Michael Carney",
+                "playerRightSlug": "michael-carney",
+                "playerRankChangeLeft": -3,
+                "playerRankChangeRight": 5,
+                "player": "Henry Wright",
+                "playerSlug": "henry-wright",
+                "opponent": "Michael Carney",
+                "opponentSlug": "michael-carney",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44776,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Henry Wright",
+                "playerLeftSlug": "henry-wright",
+                "playerRightName": "Paul Rush",
+                "playerRightSlug": "paul-rush",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Henry Wright",
+                "playerSlug": "henry-wright",
+                "opponent": "Paul Rush",
+                "opponentSlug": "paul-rush",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44780,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Henry Wright",
+                "playerLeftSlug": "henry-wright",
+                "playerRightName": "Caroline Harris",
+                "playerRightSlug": "caroline-harris",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Henry Wright",
+                "playerSlug": "henry-wright",
+                "opponent": "Caroline Harris",
+                "opponentSlug": "caroline-harris",
                 "playerScore": 0,
                 "opponentScore": 3,
                 "result": "L",
@@ -361573,24 +362458,24 @@
         "setDifference": -147
       },
       "currentSeason": {
-        "played": 18,
+        "played": 21,
         "wins": 6,
         "draws": 0,
-        "losses": 12,
-        "winPercentage": 33.33,
-        "setsWon": 21,
-        "setsLost": 38,
-        "setDifference": -17
+        "losses": 15,
+        "winPercentage": 28.57,
+        "setsWon": 22,
+        "setsLost": 47,
+        "setDifference": -25
       },
       "career": {
-        "played": 108,
+        "played": 111,
         "wins": 25,
         "draws": 0,
-        "losses": 83,
-        "setsWon": 97,
-        "setsLost": 261,
-        "winPercentage": 23.15,
-        "setDifference": -164
+        "losses": 86,
+        "setsWon": 98,
+        "setsLost": 270,
+        "winPercentage": 22.52,
+        "setDifference": -172
       },
       "seasons": {
         "2022": {
@@ -365515,7 +366400,7 @@
             "id": 629,
             "name": "Issy Sinkinson",
             "slug": "issy-sinkinson",
-            "rank": 233,
+            "rank": 227,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 93,
@@ -365525,14 +366410,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 18,
+            "played": 21,
             "wins": 6,
             "draws": 0,
-            "losses": 12,
-            "winPercentage": 33.33,
-            "setsWon": 21,
-            "setsLost": 38,
-            "setDifference": -17,
+            "losses": 15,
+            "winPercentage": 28.57,
+            "setsWon": 22,
+            "setsLost": 47,
+            "setDifference": -25,
             "opponents": [
               {
                 "name": "Adam Simcock",
@@ -365564,10 +366449,10 @@
               {
                 "name": "Caroline Harris",
                 "slug": "caroline-harris",
-                "played": 1,
+                "played": 2,
                 "wins": 0,
                 "draws": 0,
-                "losses": 1,
+                "losses": 2,
                 "winPercentage": 0.0
               },
               {
@@ -365625,6 +366510,15 @@
                 "winPercentage": 0.0
               },
               {
+                "name": "Michael Carney",
+                "slug": "michael-carney",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
                 "name": "Olivia Sanders",
                 "slug": "olivia-sanders",
                 "played": 1,
@@ -365645,10 +366539,10 @@
               {
                 "name": "Paul Rush",
                 "slug": "paul-rush",
-                "played": 1,
+                "played": 2,
                 "wins": 0,
                 "draws": 0,
-                "losses": 1,
+                "losses": 2,
                 "winPercentage": 0.0
               },
               {
@@ -365744,6 +366638,63 @@
                 "playerScore": 3,
                 "opponentScore": 0,
                 "result": "W",
+                "fixtureKey": null
+              },
+              {
+                "id": 44775,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Issy Sinkinson",
+                "playerLeftSlug": "issy-sinkinson",
+                "playerRightName": "Caroline Harris",
+                "playerRightSlug": "caroline-harris",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Issy Sinkinson",
+                "playerSlug": "issy-sinkinson",
+                "opponent": "Caroline Harris",
+                "opponentSlug": "caroline-harris",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44779,
+                "scoreLeft": 1,
+                "scoreRight": 3,
+                "playerLeftName": "Issy Sinkinson",
+                "playerLeftSlug": "issy-sinkinson",
+                "playerRightName": "Michael Carney",
+                "playerRightSlug": "michael-carney",
+                "playerRankChangeLeft": -3,
+                "playerRankChangeRight": 5,
+                "player": "Issy Sinkinson",
+                "playerSlug": "issy-sinkinson",
+                "opponent": "Michael Carney",
+                "opponentSlug": "michael-carney",
+                "playerScore": 1,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44781,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Issy Sinkinson",
+                "playerLeftSlug": "issy-sinkinson",
+                "playerRightName": "Paul Rush",
+                "playerRightSlug": "paul-rush",
+                "playerRankChangeLeft": -1,
+                "playerRankChangeRight": 2,
+                "player": "Issy Sinkinson",
+                "playerSlug": "issy-sinkinson",
+                "opponent": "Paul Rush",
+                "opponentSlug": "paul-rush",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
                 "fixtureKey": null
               },
               {
@@ -599165,24 +600116,24 @@
         "setDifference": -56
       },
       "currentSeason": {
-        "played": 9,
+        "played": 12,
         "wins": 2,
         "draws": 0,
-        "losses": 7,
-        "winPercentage": 22.22,
+        "losses": 10,
+        "winPercentage": 16.67,
         "setsWon": 8,
-        "setsLost": 24,
-        "setDifference": -16
+        "setsLost": 33,
+        "setDifference": -25
       },
       "career": {
-        "played": 48,
+        "played": 51,
         "wins": 11,
         "draws": 0,
-        "losses": 37,
+        "losses": 40,
         "setsWon": 49,
-        "setsLost": 121,
-        "winPercentage": 22.92,
-        "setDifference": -72
+        "setsLost": 130,
+        "winPercentage": 21.57,
+        "setDifference": -81
       },
       "seasons": {
         "2024": {
@@ -601273,7 +602224,7 @@
             "id": 701,
             "name": "Stanley Smith",
             "slug": "stanley-smith",
-            "rank": 304,
+            "rank": 297,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 93,
@@ -601283,14 +602234,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 9,
+            "played": 12,
             "wins": 2,
             "draws": 0,
-            "losses": 7,
-            "winPercentage": 22.22,
+            "losses": 10,
+            "winPercentage": 16.67,
             "setsWon": 8,
-            "setsLost": 24,
-            "setDifference": -16,
+            "setsLost": 33,
+            "setDifference": -25,
             "opponents": [
               {
                 "name": "Adam Simcock",
@@ -601304,10 +602255,10 @@
               {
                 "name": "Caroline Harris",
                 "slug": "caroline-harris",
-                "played": 1,
+                "played": 2,
                 "wins": 0,
                 "draws": 0,
-                "losses": 1,
+                "losses": 2,
                 "winPercentage": 0.0
               },
               {
@@ -601338,12 +602289,21 @@
                 "winPercentage": 100.0
               },
               {
-                "name": "Paul Rush",
-                "slug": "paul-rush",
+                "name": "Michael Carney",
+                "slug": "michael-carney",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
                 "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Paul Rush",
+                "slug": "paul-rush",
+                "played": 2,
+                "wins": 0,
+                "draws": 0,
+                "losses": 2,
                 "winPercentage": 0.0
               },
               {
@@ -601430,6 +602390,63 @@
                 "playerScore": 3,
                 "opponentScore": 2,
                 "result": "W",
+                "fixtureKey": null
+              },
+              {
+                "id": 44773,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Stanley Smith",
+                "playerLeftSlug": "stanley-smith",
+                "playerRightName": "Paul Rush",
+                "playerRightSlug": "paul-rush",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Stanley Smith",
+                "playerSlug": "stanley-smith",
+                "opponent": "Paul Rush",
+                "opponentSlug": "paul-rush",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44777,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Stanley Smith",
+                "playerLeftSlug": "stanley-smith",
+                "playerRightName": "Caroline Harris",
+                "playerRightSlug": "caroline-harris",
+                "playerRankChangeLeft": -2,
+                "playerRankChangeRight": 3,
+                "player": "Stanley Smith",
+                "playerSlug": "stanley-smith",
+                "opponent": "Caroline Harris",
+                "opponentSlug": "caroline-harris",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44782,
+                "scoreLeft": 0,
+                "scoreRight": 3,
+                "playerLeftName": "Stanley Smith",
+                "playerLeftSlug": "stanley-smith",
+                "playerRightName": "Michael Carney",
+                "playerRightSlug": "michael-carney",
+                "playerRankChangeLeft": -3,
+                "playerRankChangeRight": 5,
+                "player": "Stanley Smith",
+                "playerSlug": "stanley-smith",
+                "opponent": "Michael Carney",
+                "opponentSlug": "michael-carney",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
                 "fixtureKey": null
               },
               {
@@ -670018,24 +671035,24 @@
         "setDifference": 0
       },
       "currentSeason": {
-        "played": 18,
+        "played": 21,
         "wins": 1,
         "draws": 0,
-        "losses": 17,
-        "winPercentage": 5.56,
+        "losses": 20,
+        "winPercentage": 4.76,
         "setsWon": 6,
-        "setsLost": 52,
-        "setDifference": -46
+        "setsLost": 61,
+        "setDifference": -55
       },
       "career": {
-        "played": 18,
+        "played": 21,
         "wins": 1,
         "draws": 0,
-        "losses": 17,
+        "losses": 20,
         "setsWon": 6,
-        "setsLost": 52,
-        "winPercentage": 5.56,
-        "setDifference": -46
+        "setsLost": 61,
+        "winPercentage": 4.76,
+        "setDifference": -55
       },
       "seasons": {
         "2026": {
@@ -670044,7 +671061,7 @@
             "id": 782,
             "name": "Francis Barker",
             "slug": "francis-barker",
-            "rank": 98,
+            "rank": 96,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 86,
@@ -670054,14 +671071,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 18,
+            "played": 21,
             "wins": 1,
             "draws": 0,
-            "losses": 17,
-            "winPercentage": 5.56,
+            "losses": 20,
+            "winPercentage": 4.76,
             "setsWon": 6,
-            "setsLost": 52,
-            "setDifference": -46,
+            "setsLost": 61,
+            "setDifference": -55,
             "opponents": [
               {
                 "name": "Caroline Harris",
@@ -670109,8 +671126,26 @@
                 "winPercentage": 0.0
               },
               {
+                "name": "Ian Mills",
+                "slug": "ian-mills",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
                 "name": "Issy Sinkinson",
                 "slug": "issy-sinkinson",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "James Balmforth",
+                "slug": "james-balmforth",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -670201,6 +671236,15 @@
               {
                 "name": "Simon Pritchard",
                 "slug": "simon-pritchard",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Stuart Oliver",
+                "slug": "stuart_oliver",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -670559,6 +671603,63 @@
                 "opponentScore": 3,
                 "result": "L",
                 "fixtureKey": null
+              },
+              {
+                "id": 44764,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "Ian Mills",
+                "playerLeftSlug": "ian-mills",
+                "playerRightName": "Francis Barker",
+                "playerRightSlug": "francis-barker",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Francis Barker",
+                "playerSlug": "francis-barker",
+                "opponent": "Ian Mills",
+                "opponentSlug": "ian-mills",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44769,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "Stuart Oliver",
+                "playerLeftSlug": "stuart_oliver",
+                "playerRightName": "Francis Barker",
+                "playerRightSlug": "francis-barker",
+                "playerRankChangeLeft": 3,
+                "playerRankChangeRight": -2,
+                "player": "Francis Barker",
+                "playerSlug": "francis-barker",
+                "opponent": "Stuart Oliver",
+                "opponentSlug": "stuart_oliver",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44772,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "James Balmforth",
+                "playerLeftSlug": "james-balmforth",
+                "playerRightName": "Francis Barker",
+                "playerRightSlug": "francis-barker",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Francis Barker",
+                "playerSlug": "francis-barker",
+                "opponent": "James Balmforth",
+                "opponentSlug": "james-balmforth",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
               }
             ]
           },
@@ -670585,24 +671686,24 @@
         "setDifference": 0
       },
       "currentSeason": {
-        "played": 9,
+        "played": 12,
         "wins": 1,
         "draws": 0,
-        "losses": 8,
-        "winPercentage": 11.11,
+        "losses": 11,
+        "winPercentage": 8.33,
         "setsWon": 6,
-        "setsLost": 24,
-        "setDifference": -18
+        "setsLost": 33,
+        "setDifference": -27
       },
       "career": {
-        "played": 9,
+        "played": 12,
         "wins": 1,
         "draws": 0,
-        "losses": 8,
+        "losses": 11,
         "setsWon": 6,
-        "setsLost": 24,
-        "winPercentage": 11.11,
-        "setDifference": -18
+        "setsLost": 33,
+        "winPercentage": 8.33,
+        "setDifference": -27
       },
       "seasons": {
         "2026": {
@@ -670611,7 +671712,7 @@
             "id": 786,
             "name": "Freya Harter",
             "slug": "freya-harter",
-            "rank": 65,
+            "rank": 64,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 86,
@@ -670621,14 +671722,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 9,
+            "played": 12,
             "wins": 1,
             "draws": 0,
-            "losses": 8,
-            "winPercentage": 11.11,
+            "losses": 11,
+            "winPercentage": 8.33,
             "setsWon": 6,
-            "setsLost": 24,
-            "setDifference": -18,
+            "setsLost": 33,
+            "setDifference": -27,
             "opponents": [
               {
                 "name": "Alice Hodgkinson",
@@ -670658,8 +671759,26 @@
                 "winPercentage": 0.0
               },
               {
+                "name": "Ian Mills",
+                "slug": "ian-mills",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
                 "name": "Issy Emberton",
                 "slug": "issy-emberton",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "James Balmforth",
+                "slug": "james-balmforth",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -670705,10 +671824,10 @@
               {
                 "name": "Stuart Oliver",
                 "slug": "stuart_oliver",
-                "played": 1,
+                "played": 2,
                 "wins": 0,
                 "draws": 0,
-                "losses": 1,
+                "losses": 2,
                 "winPercentage": 0.0
               }
             ],
@@ -670879,6 +671998,63 @@
                 "playerSlug": "freya-harter",
                 "opponent": "Chris Wilkinson",
                 "opponentSlug": "chris_wilkinson",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44765,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "Stuart Oliver",
+                "playerLeftSlug": "stuart_oliver",
+                "playerRightName": "Freya Harter",
+                "playerRightSlug": "freya-harter",
+                "playerRankChangeLeft": 2,
+                "playerRankChangeRight": -1,
+                "player": "Freya Harter",
+                "playerSlug": "freya-harter",
+                "opponent": "Stuart Oliver",
+                "opponentSlug": "stuart_oliver",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44767,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "James Balmforth",
+                "playerLeftSlug": "james-balmforth",
+                "playerRightName": "Freya Harter",
+                "playerRightSlug": "freya-harter",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Freya Harter",
+                "playerSlug": "freya-harter",
+                "opponent": "James Balmforth",
+                "opponentSlug": "james-balmforth",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44770,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "Ian Mills",
+                "playerLeftSlug": "ian-mills",
+                "playerRightName": "Freya Harter",
+                "playerRightSlug": "freya-harter",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Freya Harter",
+                "playerSlug": "freya-harter",
+                "opponent": "Ian Mills",
+                "opponentSlug": "ian-mills",
                 "playerScore": 0,
                 "opponentScore": 3,
                 "result": "L",
@@ -674222,24 +675398,24 @@
         "setDifference": 0
       },
       "currentSeason": {
-        "played": 18,
-        "wins": 6,
+        "played": 21,
+        "wins": 7,
         "draws": 0,
-        "losses": 12,
+        "losses": 14,
         "winPercentage": 33.33,
-        "setsWon": 22,
-        "setsLost": 40,
-        "setDifference": -18
+        "setsWon": 25,
+        "setsLost": 47,
+        "setDifference": -22
       },
       "career": {
-        "played": 18,
-        "wins": 6,
+        "played": 21,
+        "wins": 7,
         "draws": 0,
-        "losses": 12,
-        "setsWon": 22,
-        "setsLost": 40,
+        "losses": 14,
+        "setsWon": 25,
+        "setsLost": 47,
         "winPercentage": 33.33,
-        "setDifference": -18
+        "setDifference": -22
       },
       "seasons": {
         "2026": {
@@ -674248,7 +675424,7 @@
             "id": 784,
             "name": "Thomas Marlow",
             "slug": "thomas-marlow",
-            "rank": 331,
+            "rank": 352,
             "phoneMobile": "",
             "phoneLandline": "",
             "teamId": 86,
@@ -674258,14 +675434,14 @@
           },
           "team": {},
           "statistics": {
-            "played": 18,
-            "wins": 6,
+            "played": 21,
+            "wins": 7,
             "draws": 0,
-            "losses": 12,
+            "losses": 14,
             "winPercentage": 33.33,
-            "setsWon": 22,
-            "setsLost": 40,
-            "setDifference": -18,
+            "setsWon": 25,
+            "setsLost": 47,
+            "setDifference": -22,
             "opponents": [
               {
                 "name": "Atamuno Atamuno",
@@ -674315,6 +675491,24 @@
               {
                 "name": "Georgia Cockshott",
                 "slug": "georgia_cockshott",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "Ian Mills",
+                "slug": "ian-mills",
+                "played": 1,
+                "wins": 0,
+                "draws": 0,
+                "losses": 1,
+                "winPercentage": 0.0
+              },
+              {
+                "name": "James Balmforth",
+                "slug": "james-balmforth",
                 "played": 1,
                 "wins": 0,
                 "draws": 0,
@@ -674419,6 +675613,15 @@
                 "draws": 0,
                 "losses": 1,
                 "winPercentage": 0.0
+              },
+              {
+                "name": "Stuart Oliver",
+                "slug": "stuart_oliver",
+                "played": 1,
+                "wins": 1,
+                "draws": 0,
+                "losses": 0,
+                "winPercentage": 100.0
               }
             ],
             "encounters": [
@@ -674705,6 +675908,63 @@
                 "playerScore": 1,
                 "opponentScore": 3,
                 "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44763,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "James Balmforth",
+                "playerLeftSlug": "james-balmforth",
+                "playerRightName": "Thomas Marlow",
+                "playerRightSlug": "thomas-marlow",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Thomas Marlow",
+                "playerSlug": "thomas-marlow",
+                "opponent": "James Balmforth",
+                "opponentSlug": "james-balmforth",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44766,
+                "scoreLeft": 3,
+                "scoreRight": 0,
+                "playerLeftName": "Ian Mills",
+                "playerLeftSlug": "ian-mills",
+                "playerRightName": "Thomas Marlow",
+                "playerRightSlug": "thomas-marlow",
+                "playerRankChangeLeft": 0,
+                "playerRankChangeRight": 0,
+                "player": "Thomas Marlow",
+                "playerSlug": "thomas-marlow",
+                "opponent": "Ian Mills",
+                "opponentSlug": "ian-mills",
+                "playerScore": 0,
+                "opponentScore": 3,
+                "result": "L",
+                "fixtureKey": null
+              },
+              {
+                "id": 44771,
+                "scoreLeft": 1,
+                "scoreRight": 3,
+                "playerLeftName": "Stuart Oliver",
+                "playerLeftSlug": "stuart_oliver",
+                "playerRightName": "Thomas Marlow",
+                "playerRightSlug": "thomas-marlow",
+                "playerRankChangeLeft": -14,
+                "playerRankChangeRight": 21,
+                "player": "Thomas Marlow",
+                "playerSlug": "thomas-marlow",
+                "opponent": "Stuart Oliver",
+                "opponentSlug": "stuart_oliver",
+                "playerScore": 3,
+                "opponentScore": 1,
+                "result": "W",
                 "fixtureKey": null
               },
               {
