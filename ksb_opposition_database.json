@@ -25,11 +25,11 @@
     "currentSeason": 2026,
     "oppositionPlayerCount": 489,
     "oppositionTeamCount": 111,
-    "ksbEncounterCount": 13483,
-    "enrichedEncounterCount": 13483,
+    "ksbEncounterCount": 13510,
+    "enrichedEncounterCount": 13510,
     "successfulApiLookupsThisRun": 0,
     "failedApiLookupsThisRun": 0,
-    "lastUpdated": "2026-12-10T07:10:20.570569+00:00"
+    "lastUpdated": "2026-12-10T09:39:12.520701+00:00"
   },
   "players": {
     "aamir-gondal": {
@@ -24704,14 +24704,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 16,
-        "wins": 6,
+        "played": 19,
+        "wins": 8,
         "draws": 0,
-        "losses": 10,
-        "winPercentage": 37.5,
-        "setsWon": 24,
-        "setsLost": 40,
-        "setDifference": -16
+        "losses": 11,
+        "winPercentage": 42.11,
+        "setsWon": 32,
+        "setsLost": 45,
+        "setDifference": -13
       },
       "ksbBySeason": {
         "2013": {
@@ -24745,14 +24745,14 @@
           "setDifference": -11
         },
         "2026": {
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 6,
-          "setsLost": 8,
-          "setDifference": -2
+          "losses": 3,
+          "winPercentage": 50.0,
+          "setsWon": 14,
+          "setsLost": 13,
+          "setDifference": 1
         }
       },
       "ksbByTeam": {
@@ -24795,14 +24795,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 6,
-          "setsLost": 8,
-          "setDifference": -2
+          "losses": 3,
+          "winPercentage": 50.0,
+          "setsWon": 14,
+          "setsLost": 13,
+          "setDifference": 1
         }
       },
       "ksbEncounters": [
@@ -24933,6 +24933,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 2489
+        },
+        {
+          "id": 44827,
+          "season": 2026,
+          "ksbPlayer": "Craig Milnes",
+          "ksbPlayerSlug": "craig-milnes",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 2,
+          "playerLeftName": "Craig Milnes",
+          "playerLeftSlug": "craig-milnes",
+          "playerRightName": "Andrea Harrison",
+          "playerRightSlug": "andrea-harrison",
+          "playerRankChangeLeft": 17,
+          "playerRankChangeRight": -11,
+          "ksbPlayerScore": 3,
+          "opponentScore": 2,
+          "resultForKSBPlayer": "W",
+          "opponent": "Andrea Harrison",
+          "opponentSlug": "andrea-harrison",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 22,
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows",
+            "divisionId": 1,
+            "division": null,
+            "rank": 2532
+          },
+          "opponentDivision": null,
+          "opponentRank": 2532
         },
         {
           "id": 462,
@@ -25191,6 +25223,38 @@
           "opponentRank": 2489
         },
         {
+          "id": 44830,
+          "season": 2026,
+          "ksbPlayer": "Pawel Mlynarski",
+          "ksbPlayerSlug": "pawel-mlynarski",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Pawel Mlynarski",
+          "playerLeftSlug": "pawel-mlynarski",
+          "playerRightName": "Andrea Harrison",
+          "playerRightSlug": "andrea-harrison",
+          "playerRankChangeLeft": -8,
+          "playerRankChangeRight": 12,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Andrea Harrison",
+          "opponentSlug": "andrea-harrison",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 22,
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows",
+            "divisionId": 1,
+            "division": null,
+            "rank": 2532
+          },
+          "opponentDivision": null,
+          "opponentRank": 2532
+        },
+        {
           "id": 37929,
           "season": 2024,
           "ksbPlayer": "Simon Brooke",
@@ -25304,6 +25368,38 @@
           "ksbPlayerScore": 2,
           "opponentScore": 3,
           "resultForKSBPlayer": "L",
+          "opponent": "Andrea Harrison",
+          "opponentSlug": "andrea-harrison",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 22,
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows",
+            "divisionId": 1,
+            "division": null,
+            "rank": 2532
+          },
+          "opponentDivision": null,
+          "opponentRank": 2532
+        },
+        {
+          "id": 44825,
+          "season": 2026,
+          "ksbPlayer": "Dave Jefferson",
+          "ksbPlayerSlug": "dave-jefferson",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 0,
+          "playerLeftName": "Dave Jefferson",
+          "playerLeftSlug": "dave-jefferson",
+          "playerRightName": "Andrea Harrison",
+          "playerRightSlug": "andrea-harrison",
+          "playerRankChangeLeft": 12,
+          "playerRankChangeRight": -8,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
           "opponent": "Andrea Harrison",
           "opponentSlug": "andrea-harrison",
           "fixtureKey": null,
@@ -36161,14 +36257,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 15,
-        "wins": 3,
+        "played": 18,
+        "wins": 5,
         "draws": 0,
-        "losses": 12,
-        "winPercentage": 20.0,
-        "setsWon": 18,
-        "setsLost": 39,
-        "setDifference": -21
+        "losses": 13,
+        "winPercentage": 27.78,
+        "setsWon": 26,
+        "setsLost": 43,
+        "setDifference": -17
       },
       "ksbBySeason": {
         "2024": {
@@ -36182,14 +36278,14 @@
           "setDifference": -17
         },
         "2026": {
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 3,
-          "setsLost": 7,
-          "setDifference": -4
+          "losses": 3,
+          "winPercentage": 50.0,
+          "setsWon": 11,
+          "setsLost": 11,
+          "setDifference": 0
         }
       },
       "ksbByTeam": {
@@ -36232,14 +36328,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 3,
-          "setsLost": 7,
-          "setDifference": -4
+          "losses": 3,
+          "winPercentage": 50.0,
+          "setsWon": 11,
+          "setsLost": 11,
+          "setDifference": 0
         }
       },
       "ksbEncounters": [
@@ -36434,6 +36530,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 2549
+        },
+        {
+          "id": 44840,
+          "season": 2026,
+          "ksbPlayer": "Daven Argile",
+          "ksbPlayerSlug": "daven-argile",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 2,
+          "playerLeftName": "Ben Farrar",
+          "playerLeftSlug": "ben-farrar",
+          "playerRightName": "Daven Argile",
+          "playerRightSlug": "daven-argile",
+          "playerRankChangeLeft": 26,
+          "playerRankChangeRight": -17,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Ben Farrar",
+          "opponentSlug": "ben-farrar",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 9,
+            "name": "Spartans",
+            "slug": "spartans",
+            "divisionId": 1,
+            "division": null,
+            "rank": 2553
+          },
+          "opponentDivision": null,
+          "opponentRank": 2553
         },
         {
           "id": 37036,
@@ -36706,6 +36834,70 @@
           "playerRightSlug": "ben-farrar",
           "playerRankChangeLeft": 17,
           "playerRankChangeRight": -11,
+          "ksbPlayerScore": 3,
+          "opponentScore": 1,
+          "resultForKSBPlayer": "W",
+          "opponent": "Ben Farrar",
+          "opponentSlug": "ben-farrar",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 9,
+            "name": "Spartans",
+            "slug": "spartans",
+            "divisionId": 1,
+            "division": null,
+            "rank": 2553
+          },
+          "opponentDivision": null,
+          "opponentRank": 2553
+        },
+        {
+          "id": 44836,
+          "season": 2026,
+          "ksbPlayer": "Rob Hall",
+          "ksbPlayerSlug": "rob-hall",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 0,
+          "scoreRight": 3,
+          "playerLeftName": "Ben Farrar",
+          "playerLeftSlug": "ben-farrar",
+          "playerRightName": "Rob Hall",
+          "playerRightSlug": "rob-hall",
+          "playerRankChangeLeft": -5,
+          "playerRankChangeRight": 8,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Ben Farrar",
+          "opponentSlug": "ben-farrar",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 9,
+            "name": "Spartans",
+            "slug": "spartans",
+            "divisionId": 1,
+            "division": null,
+            "rank": 2553
+          },
+          "opponentDivision": null,
+          "opponentRank": 2553
+        },
+        {
+          "id": 44834,
+          "season": 2026,
+          "ksbPlayer": "Timothy Vaughan",
+          "ksbPlayerSlug": "timothy-vaughan",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 1,
+          "scoreRight": 3,
+          "playerLeftName": "Ben Farrar",
+          "playerLeftSlug": "ben-farrar",
+          "playerRightName": "Timothy Vaughan",
+          "playerRightSlug": "timothy-vaughan",
+          "playerRankChangeLeft": -9,
+          "playerRankChangeRight": 14,
           "ksbPlayerScore": 3,
           "opponentScore": 1,
           "resultForKSBPlayer": "W",
@@ -56497,14 +56689,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 37,
-        "wins": 7,
+        "played": 40,
+        "wins": 8,
         "draws": 0,
-        "losses": 30,
-        "winPercentage": 18.92,
-        "setsWon": 30,
-        "setsLost": 94,
-        "setDifference": -64
+        "losses": 32,
+        "winPercentage": 20.0,
+        "setsWon": 34,
+        "setsLost": 101,
+        "setDifference": -67
       },
       "ksbBySeason": {
         "2023": {
@@ -56538,14 +56730,14 @@
           "setDifference": -26
         },
         "2026": {
-          "played": 9,
-          "wins": 0,
+          "played": 12,
+          "wins": 1,
           "draws": 0,
-          "losses": 9,
-          "winPercentage": 0.0,
-          "setsWon": 3,
-          "setsLost": 27,
-          "setDifference": -24
+          "losses": 11,
+          "winPercentage": 8.33,
+          "setsWon": 7,
+          "setsLost": 34,
+          "setDifference": -27
         }
       },
       "ksbByTeam": {
@@ -56588,14 +56780,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 9,
-          "wins": 0,
+          "played": 12,
+          "wins": 1,
           "draws": 0,
-          "losses": 9,
-          "winPercentage": 0.0,
-          "setsWon": 3,
-          "setsLost": 27,
-          "setDifference": -24
+          "losses": 11,
+          "winPercentage": 8.33,
+          "setsWon": 7,
+          "setsLost": 34,
+          "setDifference": -27
         }
       },
       "ksbEncounters": [
@@ -57046,6 +57238,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2646
+        },
+        {
+          "id": 44837,
+          "season": 2026,
+          "ksbPlayer": "Daven Argile",
+          "ksbPlayerSlug": "daven-argile",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Chris Freely",
+          "playerLeftSlug": "chris-freely",
+          "playerRightName": "Daven Argile",
+          "playerRightSlug": "daven-argile",
+          "playerRankChangeLeft": 14,
+          "playerRankChangeRight": -9,
+          "ksbPlayerScore": 1,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Chris Freely",
+          "opponentSlug": "chris-freely",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Spartans",
+            "slug": "spartans"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 43114,
@@ -57600,6 +57820,34 @@
           "opponentRank": null
         },
         {
+          "id": 44833,
+          "season": 2026,
+          "ksbPlayer": "Rob Hall",
+          "ksbPlayerSlug": "rob-hall",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 1,
+          "scoreRight": 3,
+          "playerLeftName": "Chris Freely",
+          "playerLeftSlug": "chris-freely",
+          "playerRightName": "Rob Hall",
+          "playerRightSlug": "rob-hall",
+          "playerRankChangeLeft": -11,
+          "playerRankChangeRight": 17,
+          "ksbPlayerScore": 3,
+          "opponentScore": 1,
+          "resultForKSBPlayer": "W",
+          "opponent": "Chris Freely",
+          "opponentSlug": "chris-freely",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Spartans",
+            "slug": "spartans"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
           "id": 43122,
           "season": 2026,
           "ksbPlayer": "Rob Hall",
@@ -57718,6 +57966,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2646
+        },
+        {
+          "id": 44842,
+          "season": 2026,
+          "ksbPlayer": "Timothy Vaughan",
+          "ksbPlayerSlug": "timothy-vaughan",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 0,
+          "playerLeftName": "Chris Freely",
+          "playerLeftSlug": "chris-freely",
+          "playerRightName": "Timothy Vaughan",
+          "playerRightSlug": "timothy-vaughan",
+          "playerRankChangeLeft": 5,
+          "playerRankChangeRight": -3,
+          "ksbPlayerScore": 0,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Chris Freely",
+          "opponentSlug": "chris-freely",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Spartans",
+            "slug": "spartans"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 43119,
@@ -69883,14 +70159,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 114,
+        "played": 117,
         "wins": 43,
         "draws": 1,
-        "losses": 70,
-        "winPercentage": 37.72,
-        "setsWon": 181,
-        "setsLost": 245,
-        "setDifference": -64
+        "losses": 73,
+        "winPercentage": 36.75,
+        "setsWon": 185,
+        "setsLost": 254,
+        "setDifference": -69
       },
       "ksbBySeason": {
         "2013": {
@@ -70014,14 +70290,14 @@
           "setDifference": 3
         },
         "2026": {
-          "played": 6,
+          "played": 9,
           "wins": 1,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 16.67,
-          "setsWon": 5,
-          "setsLost": 16,
-          "setDifference": -11
+          "losses": 8,
+          "winPercentage": 11.11,
+          "setsWon": 9,
+          "setsLost": 25,
+          "setDifference": -16
         }
       },
       "ksbByTeam": {
@@ -70088,14 +70364,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 6,
+          "played": 9,
           "wins": 1,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 16.67,
-          "setsWon": 5,
-          "setsLost": 16,
-          "setDifference": -11
+          "losses": 8,
+          "winPercentage": 11.11,
+          "setsWon": 9,
+          "setsLost": 25,
+          "setDifference": -16
         }
       },
       "ksbEncounters": [
@@ -70640,6 +70916,34 @@
           "opponentRank": 1948
         },
         {
+          "id": 44821,
+          "season": 2026,
+          "ksbPlayer": "Bernard Milnes",
+          "ksbPlayerSlug": "bernard-milnes",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 1,
+          "scoreRight": 3,
+          "playerLeftName": "Bernard Milnes",
+          "playerLeftSlug": "bernard-milnes",
+          "playerRightName": "Dan Chamberlain",
+          "playerRightSlug": "dan-chamberlain",
+          "playerRankChangeLeft": -2,
+          "playerRankChangeRight": 3,
+          "ksbPlayerScore": 1,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Dan Chamberlain",
+          "opponentSlug": "dan-chamberlain",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Past Masters",
+            "slug": "past-masters"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
           "id": 43881,
           "season": 2026,
           "ksbPlayer": "Brian Bradshaw",
@@ -70907,6 +71211,34 @@
           "playerRankChangeLeft": 9,
           "playerRankChangeRight": -6,
           "ksbPlayerScore": 0,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Dan Chamberlain",
+          "opponentSlug": "dan-chamberlain",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Past Masters",
+            "slug": "past-masters"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
+          "id": 44816,
+          "season": 2026,
+          "ksbPlayer": "Carlton Cooper",
+          "ksbPlayerSlug": "carlton-cooper",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 1,
+          "scoreRight": 3,
+          "playerLeftName": "Carlton Cooper",
+          "playerLeftSlug": "carlton-cooper",
+          "playerRightName": "Dan Chamberlain",
+          "playerRightSlug": "dan-chamberlain",
+          "playerRankChangeLeft": -5,
+          "playerRankChangeRight": 8,
+          "ksbPlayerScore": 1,
           "opponentScore": 3,
           "resultForKSBPlayer": "L",
           "opponent": "Dan Chamberlain",
@@ -72147,6 +72479,34 @@
           "playerRankChangeLeft": 12,
           "playerRankChangeRight": -8,
           "ksbPlayerScore": 1,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Dan Chamberlain",
+          "opponentSlug": "dan-chamberlain",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Past Masters",
+            "slug": "past-masters"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
+          "id": 44813,
+          "season": 2026,
+          "ksbPlayer": "Mark Gavin",
+          "ksbPlayerSlug": "mark-gavin",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Mark Gavin",
+          "playerLeftSlug": "mark-gavin",
+          "playerRightName": "Dan Chamberlain",
+          "playerRightSlug": "dan-chamberlain",
+          "playerRankChangeLeft": -6,
+          "playerRankChangeRight": 9,
+          "ksbPlayerScore": 2,
           "opponentScore": 3,
           "resultForKSBPlayer": "L",
           "opponent": "Dan Chamberlain",
@@ -93413,14 +93773,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 68,
-        "wins": 46,
+        "played": 71,
+        "wins": 48,
         "draws": 0,
-        "losses": 22,
-        "winPercentage": 67.65,
-        "setsWon": 153,
-        "setsLost": 85,
-        "setDifference": 68
+        "losses": 23,
+        "winPercentage": 67.61,
+        "setsWon": 161,
+        "setsLost": 90,
+        "setDifference": 71
       },
       "ksbBySeason": {
         "2013": {
@@ -93514,14 +93874,14 @@
           "setDifference": 9
         },
         "2026": {
-          "played": 9,
-          "wins": 5,
+          "played": 12,
+          "wins": 7,
           "draws": 0,
-          "losses": 4,
-          "winPercentage": 55.56,
-          "setsWon": 18,
-          "setsLost": 15,
-          "setDifference": 3
+          "losses": 5,
+          "winPercentage": 58.33,
+          "setsWon": 26,
+          "setsLost": 20,
+          "setDifference": 6
         }
       },
       "ksbByTeam": {
@@ -93576,14 +93936,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 9,
-          "wins": 5,
+          "played": 12,
+          "wins": 7,
           "draws": 0,
-          "losses": 4,
-          "winPercentage": 55.56,
-          "setsWon": 18,
-          "setsLost": 15,
-          "setDifference": 3
+          "losses": 5,
+          "winPercentage": 58.33,
+          "setsWon": 26,
+          "setsLost": 20,
+          "setDifference": 6
         }
       },
       "ksbEncounters": [
@@ -94058,6 +94418,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2421
+        },
+        {
+          "id": 44832,
+          "season": 2026,
+          "ksbPlayer": "Craig Milnes",
+          "ksbPlayerSlug": "craig-milnes",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Craig Milnes",
+          "playerLeftSlug": "craig-milnes",
+          "playerRightName": "David Eastwood",
+          "playerRightSlug": "david-eastwood",
+          "playerRankChangeLeft": 12,
+          "playerRankChangeRight": -8,
+          "ksbPlayerScore": 3,
+          "opponentScore": 1,
+          "resultForKSBPlayer": "W",
+          "opponent": "David Eastwood",
+          "opponentSlug": "david-eastwood",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 43132,
@@ -95352,6 +95740,34 @@
           "opponentRank": 2403
         },
         {
+          "id": 44824,
+          "season": 2026,
+          "ksbPlayer": "Pawel Mlynarski",
+          "ksbPlayerSlug": "pawel-mlynarski",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Pawel Mlynarski",
+          "playerLeftSlug": "pawel-mlynarski",
+          "playerRightName": "David Eastwood",
+          "playerRightSlug": "david-eastwood",
+          "playerRankChangeLeft": 9,
+          "playerRankChangeRight": -6,
+          "ksbPlayerScore": 3,
+          "opponentScore": 1,
+          "resultForKSBPlayer": "W",
+          "opponent": "David Eastwood",
+          "opponentSlug": "david-eastwood",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
           "id": 43127,
           "season": 2026,
           "ksbPlayer": "Pawel Mlynarski",
@@ -95726,6 +96142,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2458
+        },
+        {
+          "id": 44829,
+          "season": 2026,
+          "ksbPlayer": "Dave Jefferson",
+          "ksbPlayerSlug": "dave-jefferson",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Dave Jefferson",
+          "playerLeftSlug": "dave-jefferson",
+          "playerRightName": "David Eastwood",
+          "playerRightSlug": "david-eastwood",
+          "playerRankChangeLeft": -11,
+          "playerRankChangeRight": 17,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "David Eastwood",
+          "opponentSlug": "david-eastwood",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         }
       ],
       "apiStatus": "success",
@@ -144081,14 +144525,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 54,
-        "wins": 41,
+        "played": 57,
+        "wins": 43,
         "draws": 0,
-        "losses": 13,
-        "winPercentage": 75.93,
-        "setsWon": 133,
-        "setsLost": 71,
-        "setDifference": 62
+        "losses": 14,
+        "winPercentage": 75.44,
+        "setsWon": 140,
+        "setsLost": 76,
+        "setDifference": 64
       },
       "ksbBySeason": {
         "2013": {
@@ -144152,14 +144596,14 @@
           "setDifference": 12
         },
         "2026": {
-          "played": 6,
-          "wins": 3,
+          "played": 9,
+          "wins": 5,
           "draws": 0,
-          "losses": 3,
-          "winPercentage": 50.0,
-          "setsWon": 11,
-          "setsLost": 12,
-          "setDifference": -1
+          "losses": 4,
+          "winPercentage": 55.56,
+          "setsWon": 18,
+          "setsLost": 17,
+          "setDifference": 1
         }
       },
       "ksbByTeam": {
@@ -144226,14 +144670,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 6,
-          "wins": 3,
+          "played": 9,
+          "wins": 5,
           "draws": 0,
-          "losses": 3,
-          "winPercentage": 50.0,
-          "setsWon": 11,
-          "setsLost": 12,
-          "setDifference": -1
+          "losses": 4,
+          "winPercentage": 55.56,
+          "setsWon": 18,
+          "setsLost": 17,
+          "setDifference": 1
         }
       },
       "ksbEncounters": [
@@ -144300,6 +144744,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 2126
+        },
+        {
+          "id": 44815,
+          "season": 2026,
+          "ksbPlayer": "Bernard Milnes",
+          "ksbPlayerSlug": "bernard-milnes",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 2,
+          "playerLeftName": "Bernard Milnes",
+          "playerLeftSlug": "bernard-milnes",
+          "playerRightName": "Ged Simpson",
+          "playerRightSlug": "ged-simpson",
+          "playerRankChangeLeft": 17,
+          "playerRankChangeRight": -11,
+          "ksbPlayerScore": 3,
+          "opponentScore": 2,
+          "resultForKSBPlayer": "W",
+          "opponent": "Ged Simpson",
+          "opponentSlug": "ged-simpson",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 73,
+            "name": "Past Masters",
+            "slug": "past-masters",
+            "divisionId": 2,
+            "division": null,
+            "rank": 1695
+          },
+          "opponentDivision": null,
+          "opponentRank": 1695
         },
         {
           "id": 31590,
@@ -144460,6 +144936,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 1858
+        },
+        {
+          "id": 44820,
+          "season": 2026,
+          "ksbPlayer": "Carlton Cooper",
+          "ksbPlayerSlug": "carlton-cooper",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 0,
+          "playerLeftName": "Carlton Cooper",
+          "playerLeftSlug": "carlton-cooper",
+          "playerRightName": "Ged Simpson",
+          "playerRightSlug": "ged-simpson",
+          "playerRankChangeLeft": 8,
+          "playerRankChangeRight": -5,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Ged Simpson",
+          "opponentSlug": "ged-simpson",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 73,
+            "name": "Past Masters",
+            "slug": "past-masters",
+            "divisionId": 2,
+            "division": null,
+            "rank": 1695
+          },
+          "opponentDivision": null,
+          "opponentRank": 1695
         },
         {
           "id": 38666,
@@ -145004,6 +145512,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 1693
+        },
+        {
+          "id": 44817,
+          "season": 2026,
+          "ksbPlayer": "Mark Gavin",
+          "ksbPlayerSlug": "mark-gavin",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 1,
+          "scoreRight": 3,
+          "playerLeftName": "Mark Gavin",
+          "playerLeftSlug": "mark-gavin",
+          "playerRightName": "Ged Simpson",
+          "playerRightSlug": "ged-simpson",
+          "playerRankChangeLeft": -17,
+          "playerRankChangeRight": 26,
+          "ksbPlayerScore": 1,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Ged Simpson",
+          "opponentSlug": "ged-simpson",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 73,
+            "name": "Past Masters",
+            "slug": "past-masters",
+            "divisionId": 2,
+            "division": null,
+            "rank": 1695
+          },
+          "opponentDivision": null,
+          "opponentRank": 1695
         },
         {
           "id": 20444,
@@ -146995,14 +147535,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 60,
-        "wins": 20,
+        "played": 63,
+        "wins": 21,
         "draws": 0,
-        "losses": 40,
+        "losses": 42,
         "winPercentage": 33.33,
-        "setsWon": 89,
-        "setsLost": 136,
-        "setDifference": -47
+        "setsWon": 96,
+        "setsLost": 142,
+        "setDifference": -46
       },
       "ksbBySeason": {
         "2021": {
@@ -147056,14 +147596,14 @@
           "setDifference": -15
         },
         "2026": {
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 2,
           "draws": 0,
-          "losses": 2,
+          "losses": 4,
           "winPercentage": 33.33,
-          "setsWon": 3,
-          "setsLost": 6,
-          "setDifference": -3
+          "setsWon": 10,
+          "setsLost": 12,
+          "setDifference": -2
         }
       },
       "ksbByTeam": {
@@ -147118,14 +147658,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 2,
           "draws": 0,
-          "losses": 2,
+          "losses": 4,
           "winPercentage": 33.33,
-          "setsWon": 3,
-          "setsLost": 6,
-          "setDifference": -3
+          "setsWon": 10,
+          "setsLost": 12,
+          "setDifference": -2
         }
       },
       "ksbEncounters": [
@@ -147514,6 +148054,38 @@
           "opponentRank": 2006
         },
         {
+          "id": 44819,
+          "season": 2026,
+          "ksbPlayer": "Bernard Milnes",
+          "ksbPlayerSlug": "bernard-milnes",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Bernard Milnes",
+          "playerLeftSlug": "bernard-milnes",
+          "playerRightName": "Geoff Ireland",
+          "playerRightSlug": "geoff-ireland",
+          "playerRankChangeLeft": -2,
+          "playerRankChangeRight": 3,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Geoff Ireland",
+          "opponentSlug": "geoff-ireland",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 73,
+            "name": "Past Masters",
+            "slug": "past-masters",
+            "divisionId": 2,
+            "division": null,
+            "rank": 2010
+          },
+          "opponentDivision": null,
+          "opponentRank": 2010
+        },
+        {
           "id": 28963,
           "season": 2022,
           "ksbPlayer": "Carlton Cooper",
@@ -147576,6 +148148,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 2006
+        },
+        {
+          "id": 44814,
+          "season": 2026,
+          "ksbPlayer": "Carlton Cooper",
+          "ksbPlayerSlug": "carlton-cooper",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 0,
+          "playerLeftName": "Carlton Cooper",
+          "playerLeftSlug": "carlton-cooper",
+          "playerRightName": "Geoff Ireland",
+          "playerRightSlug": "geoff-ireland",
+          "playerRankChangeLeft": 26,
+          "playerRankChangeRight": -17,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Geoff Ireland",
+          "opponentSlug": "geoff-ireland",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 73,
+            "name": "Past Masters",
+            "slug": "past-masters",
+            "divisionId": 2,
+            "division": null,
+            "rank": 2010
+          },
+          "opponentDivision": null,
+          "opponentRank": 2010
         },
         {
           "id": 26429,
@@ -148184,6 +148788,38 @@
           },
           "opponentDivision": null,
           "opponentRank": 2006
+        },
+        {
+          "id": 44822,
+          "season": 2026,
+          "ksbPlayer": "Mark Gavin",
+          "ksbPlayerSlug": "mark-gavin",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Mark Gavin",
+          "playerLeftSlug": "mark-gavin",
+          "playerRightName": "Geoff Ireland",
+          "playerRightSlug": "geoff-ireland",
+          "playerRankChangeLeft": -5,
+          "playerRankChangeRight": 8,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Geoff Ireland",
+          "opponentSlug": "geoff-ireland",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "id": 73,
+            "name": "Past Masters",
+            "slug": "past-masters",
+            "divisionId": 2,
+            "division": null,
+            "rank": 2010
+          },
+          "opponentDivision": null,
+          "opponentRank": 2010
         },
         {
           "id": 40652,
@@ -201698,14 +202334,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 45,
-        "wins": 32,
+        "played": 48,
+        "wins": 35,
         "draws": 0,
         "losses": 13,
-        "winPercentage": 71.11,
-        "setsWon": 108,
-        "setsLost": 66,
-        "setDifference": 42
+        "winPercentage": 72.92,
+        "setsWon": 117,
+        "setsLost": 68,
+        "setDifference": 49
       },
       "ksbBySeason": {
         "2022": {
@@ -201749,14 +202385,14 @@
           "setDifference": 5
         },
         "2026": {
-          "played": 3,
-          "wins": 3,
+          "played": 6,
+          "wins": 6,
           "draws": 0,
           "losses": 0,
           "winPercentage": 100.0,
-          "setsWon": 9,
-          "setsLost": 3,
-          "setDifference": 6
+          "setsWon": 18,
+          "setsLost": 5,
+          "setDifference": 13
         }
       },
       "ksbByTeam": {
@@ -201799,14 +202435,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 3,
-          "wins": 3,
+          "played": 6,
+          "wins": 6,
           "draws": 0,
           "losses": 0,
           "winPercentage": 100.0,
-          "setsWon": 9,
-          "setsLost": 3,
-          "setDifference": 6
+          "setsWon": 18,
+          "setsLost": 5,
+          "setDifference": 13
         }
       },
       "ksbEncounters": [
@@ -202317,6 +202953,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2322
+        },
+        {
+          "id": 44823,
+          "season": 2026,
+          "ksbPlayer": "Craig Milnes",
+          "ksbPlayerSlug": "craig-milnes",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Craig Milnes",
+          "playerLeftSlug": "craig-milnes",
+          "playerRightName": "Jacob Blackburn",
+          "playerRightSlug": "jacob-blackburn",
+          "playerRankChangeLeft": 8,
+          "playerRankChangeRight": -5,
+          "ksbPlayerScore": 3,
+          "opponentScore": 1,
+          "resultForKSBPlayer": "W",
+          "opponent": "Jacob Blackburn",
+          "opponentSlug": "jacob-blackburn",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 30647,
@@ -203047,6 +203711,34 @@
           "opponentRank": 2186
         },
         {
+          "id": 44826,
+          "season": 2026,
+          "ksbPlayer": "Pawel Mlynarski",
+          "ksbPlayerSlug": "pawel-mlynarski",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Pawel Mlynarski",
+          "playerLeftSlug": "pawel-mlynarski",
+          "playerRightName": "Jacob Blackburn",
+          "playerRightSlug": "jacob-blackburn",
+          "playerRankChangeLeft": 5,
+          "playerRankChangeRight": -3,
+          "ksbPlayerScore": 3,
+          "opponentScore": 1,
+          "resultForKSBPlayer": "W",
+          "opponent": "Jacob Blackburn",
+          "opponentSlug": "jacob-blackburn",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
           "id": 37932,
           "season": 2024,
           "ksbPlayer": "Simon Brooke",
@@ -203237,6 +203929,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2186
+        },
+        {
+          "id": 44831,
+          "season": 2026,
+          "ksbPlayer": "Dave Jefferson",
+          "ksbPlayerSlug": "dave-jefferson",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 0,
+          "playerLeftName": "Dave Jefferson",
+          "playerLeftSlug": "dave-jefferson",
+          "playerRightName": "Jacob Blackburn",
+          "playerRightSlug": "jacob-blackburn",
+          "playerRankChangeLeft": 5,
+          "playerRankChangeRight": -3,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Jacob Blackburn",
+          "opponentSlug": "jacob-blackburn",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Black Widows",
+            "slug": "burnley-black-widows"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         }
       ],
       "apiStatus": "success",
@@ -472660,14 +473380,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 9,
-        "wins": 5,
+        "played": 12,
+        "wins": 8,
         "draws": 0,
         "losses": 4,
-        "winPercentage": 55.56,
-        "setsWon": 17,
+        "winPercentage": 66.67,
+        "setsWon": 26,
         "setsLost": 19,
-        "setDifference": -2
+        "setDifference": 7
       },
       "ksbBySeason": {
         "2025": {
@@ -472681,14 +473401,14 @@
           "setDifference": 1
         },
         "2026": {
-          "played": 6,
-          "wins": 3,
+          "played": 9,
+          "wins": 6,
           "draws": 0,
           "losses": 3,
-          "winPercentage": 50.0,
-          "setsWon": 10,
+          "winPercentage": 66.67,
+          "setsWon": 19,
           "setsLost": 13,
-          "setDifference": -3
+          "setDifference": 6
         }
       },
       "ksbByTeam": {
@@ -472719,14 +473439,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 6,
-          "wins": 3,
+          "played": 9,
+          "wins": 6,
           "draws": 0,
           "losses": 3,
-          "winPercentage": 50.0,
-          "setsWon": 10,
+          "winPercentage": 66.67,
+          "setsWon": 19,
           "setsLost": 13,
-          "setDifference": -3
+          "setDifference": 6
         }
       },
       "ksbEncounters": [
@@ -472825,6 +473545,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 2418
+        },
+        {
+          "id": 44835,
+          "season": 2026,
+          "ksbPlayer": "Daven Argile",
+          "ksbPlayerSlug": "daven-argile",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 0,
+          "scoreRight": 3,
+          "playerLeftName": "Simon Brooke",
+          "playerLeftSlug": "simon_brooke",
+          "playerRightName": "Daven Argile",
+          "playerRightSlug": "daven-argile",
+          "playerRankChangeLeft": -3,
+          "playerRankChangeRight": 5,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Simon Brooke",
+          "opponentSlug": "simon_brooke",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Spartans",
+            "slug": "spartans"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 43120,
@@ -472939,6 +473687,34 @@
           "opponentRank": null
         },
         {
+          "id": 44841,
+          "season": 2026,
+          "ksbPlayer": "Rob Hall",
+          "ksbPlayerSlug": "rob-hall",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 0,
+          "scoreRight": 3,
+          "playerLeftName": "Simon Brooke",
+          "playerLeftSlug": "simon_brooke",
+          "playerRightName": "Rob Hall",
+          "playerRightSlug": "rob-hall",
+          "playerRankChangeLeft": 0,
+          "playerRankChangeRight": 0,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Simon Brooke",
+          "opponentSlug": "simon_brooke",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Spartans",
+            "slug": "spartans"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
           "id": 44274,
           "season": 2026,
           "ksbPlayer": "Simon Milnes",
@@ -472983,6 +473759,34 @@
           "playerRankChangeRight": -9,
           "ksbPlayerScore": 3,
           "opponentScore": 2,
+          "resultForKSBPlayer": "W",
+          "opponent": "Simon Brooke",
+          "opponentSlug": "simon_brooke",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Spartans",
+            "slug": "spartans"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
+          "id": 44839,
+          "season": 2026,
+          "ksbPlayer": "Timothy Vaughan",
+          "ksbPlayerSlug": "timothy-vaughan",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 0,
+          "scoreRight": 3,
+          "playerLeftName": "Simon Brooke",
+          "playerLeftSlug": "simon_brooke",
+          "playerRightName": "Timothy Vaughan",
+          "playerRightSlug": "timothy-vaughan",
+          "playerRankChangeLeft": 0,
+          "playerRankChangeRight": 0,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
           "resultForKSBPlayer": "W",
           "opponent": "Simon Brooke",
           "opponentSlug": "simon_brooke",
@@ -526936,14 +527740,14 @@
       "slug": "burnley-black-widows",
       "divisions": {},
       "seasons": {
-        "2026": 24
+        "2026": 33
       },
-      "played": 24,
-      "wins": 18,
+      "played": 33,
+      "wins": 25,
       "draws": 0,
-      "losses": 6,
-      "setsWon": 60,
-      "setsLost": 27,
+      "losses": 8,
+      "setsWon": 85,
+      "setsLost": 39,
       "ksbPlayers": {
         "alan-meltzer": {
           "name": "Alan Meltzer",
@@ -526969,14 +527773,25 @@
         },
         "craig-milnes": {
           "name": "Craig Milnes",
-          "played": 2,
-          "wins": 1,
+          "played": 5,
+          "wins": 4,
           "draws": 0,
           "losses": 1,
-          "winPercentage": 50.0,
-          "setsWon": 5,
+          "winPercentage": 80.0,
+          "setsWon": 14,
+          "setsLost": 7,
+          "setDifference": 7
+        },
+        "dave-jefferson": {
+          "name": "Dave Jefferson",
+          "played": 3,
+          "wins": 2,
+          "draws": 0,
+          "losses": 1,
+          "winPercentage": 66.67,
+          "setsWon": 8,
           "setsLost": 3,
-          "setDifference": 2
+          "setDifference": 5
         },
         "daven-argile": {
           "name": "Daven Argile",
@@ -527024,14 +527839,14 @@
         },
         "pawel-mlynarski": {
           "name": "Pawel Mlynarski",
-          "played": 2,
-          "wins": 2,
+          "played": 5,
+          "wins": 4,
           "draws": 0,
-          "losses": 0,
-          "winPercentage": 100.0,
-          "setsWon": 6,
-          "setsLost": 1,
-          "setDifference": 5
+          "losses": 1,
+          "winPercentage": 80.0,
+          "setsWon": 14,
+          "setsLost": 6,
+          "setDifference": 8
         },
         "stuart-landes": {
           "name": "Stuart Landes",
@@ -527048,25 +527863,25 @@
       "oppositionPlayers": {
         "andrea-harrison": {
           "name": "Andrea Harrison",
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 6,
-          "setsLost": 8,
-          "setDifference": -2
+          "losses": 3,
+          "winPercentage": 50.0,
+          "setsWon": 14,
+          "setsLost": 13,
+          "setDifference": 1
         },
         "david-eastwood": {
           "name": "David Eastwood",
-          "played": 9,
-          "wins": 5,
+          "played": 12,
+          "wins": 7,
           "draws": 0,
-          "losses": 4,
-          "winPercentage": 55.56,
-          "setsWon": 18,
-          "setsLost": 15,
-          "setDifference": 3
+          "losses": 5,
+          "winPercentage": 58.33,
+          "setsWon": 26,
+          "setsLost": 20,
+          "setDifference": 6
         },
         "douglas_hodgson": {
           "name": "Douglas Hodgson",
@@ -527081,18 +527896,18 @@
         },
         "jacob-blackburn": {
           "name": "Jacob Blackburn",
-          "played": 3,
-          "wins": 3,
+          "played": 6,
+          "wins": 6,
           "draws": 0,
           "losses": 0,
           "winPercentage": 100.0,
-          "setsWon": 9,
-          "setsLost": 3,
-          "setDifference": 6
+          "setsWon": 18,
+          "setsLost": 5,
+          "setDifference": 13
         }
       },
-      "winPercentage": 75.0,
-      "setDifference": 33
+      "winPercentage": 75.76,
+      "setDifference": 46
     },
     "burnley-boys-club": {
       "name": "Burnley Boys Club",
@@ -545885,16 +546700,16 @@
       "slug": "past-masters",
       "divisions": {},
       "seasons": {
-        "2026": 24,
+        "2026": 33,
         "2024": 48,
         "2025": 54
       },
-      "played": 126,
-      "wins": 62,
+      "played": 135,
+      "wins": 65,
       "draws": 0,
-      "losses": 64,
-      "setsWon": 227,
-      "setsLost": 248,
+      "losses": 70,
+      "setsWon": 245,
+      "setsLost": 268,
       "ksbPlayers": {
         "andy-cretney": {
           "name": "Andy Cretney",
@@ -545920,14 +546735,14 @@
         },
         "bernard-milnes": {
           "name": "Bernard Milnes",
-          "played": 5,
-          "wins": 3,
+          "played": 8,
+          "wins": 4,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 60.0,
-          "setsWon": 10,
-          "setsLost": 10,
-          "setDifference": 0
+          "losses": 4,
+          "winPercentage": 50.0,
+          "setsWon": 16,
+          "setsLost": 18,
+          "setDifference": -2
         },
         "brian-bradshaw": {
           "name": "Brian Bradshaw",
@@ -545942,14 +546757,14 @@
         },
         "carlton-cooper": {
           "name": "Carlton Cooper",
-          "played": 11,
-          "wins": 5,
+          "played": 14,
+          "wins": 7,
           "draws": 0,
-          "losses": 6,
-          "winPercentage": 45.45,
-          "setsWon": 18,
-          "setsLost": 21,
-          "setDifference": -3
+          "losses": 7,
+          "winPercentage": 50.0,
+          "setsWon": 25,
+          "setsLost": 24,
+          "setDifference": 1
         },
         "dan-bower": {
           "name": "Dan Bower",
@@ -546008,14 +546823,14 @@
         },
         "mark-gavin": {
           "name": "Mark Gavin",
-          "played": 8,
+          "played": 11,
           "wins": 4,
           "draws": 0,
-          "losses": 4,
-          "winPercentage": 50.0,
-          "setsWon": 15,
-          "setsLost": 13,
-          "setDifference": 2
+          "losses": 7,
+          "winPercentage": 36.36,
+          "setsWon": 20,
+          "setsLost": 22,
+          "setDifference": -2
         },
         "matt-hodgkinson": {
           "name": "Matt Hodgkinson",
@@ -546142,36 +546957,36 @@
       "oppositionPlayers": {
         "dan-chamberlain": {
           "name": "Dan Chamberlain",
-          "played": 42,
+          "played": 45,
           "wins": 14,
           "draws": 0,
-          "losses": 28,
-          "winPercentage": 33.33,
-          "setsWon": 57,
-          "setsLost": 95,
-          "setDifference": -38
+          "losses": 31,
+          "winPercentage": 31.11,
+          "setsWon": 61,
+          "setsLost": 104,
+          "setDifference": -43
         },
         "ged-simpson": {
           "name": "Ged Simpson",
-          "played": 24,
-          "wins": 16,
+          "played": 27,
+          "wins": 18,
           "draws": 0,
-          "losses": 8,
+          "losses": 9,
           "winPercentage": 66.67,
-          "setsWon": 57,
-          "setsLost": 41,
-          "setDifference": 16
+          "setsWon": 64,
+          "setsLost": 46,
+          "setDifference": 18
         },
         "geoff-ireland": {
           "name": "Geoff Ireland",
-          "played": 24,
-          "wins": 8,
+          "played": 27,
+          "wins": 9,
           "draws": 0,
-          "losses": 16,
+          "losses": 18,
           "winPercentage": 33.33,
-          "setsWon": 32,
-          "setsLost": 57,
-          "setDifference": -25
+          "setsWon": 39,
+          "setsLost": 63,
+          "setDifference": -24
         },
         "ian-pickles": {
           "name": "Ian Pickles",
@@ -546185,8 +547000,8 @@
           "setDifference": 26
         }
       },
-      "winPercentage": 49.21,
-      "setDifference": -21
+      "winPercentage": 48.15,
+      "setDifference": -23
     },
     "past-masters-a": {
       "name": "Past Masters A",
@@ -551363,15 +552178,15 @@
       "divisions": {},
       "seasons": {
         "2025": 39,
-        "2026": 27,
+        "2026": 36,
         "2024": 36
       },
-      "played": 102,
-      "wins": 27,
+      "played": 111,
+      "wins": 33,
       "draws": 0,
-      "losses": 75,
-      "setsWon": 122,
-      "setsLost": 248,
+      "losses": 78,
+      "setsWon": 143,
+      "setsLost": 259,
       "ksbPlayers": {
         "ben-armstrong": {
           "name": "Ben Armstrong",
@@ -551419,13 +552234,13 @@
         },
         "daven-argile": {
           "name": "Daven Argile",
-          "played": 6,
-          "wins": 4,
+          "played": 9,
+          "wins": 5,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 66.67,
-          "setsWon": 15,
-          "setsLost": 11,
+          "losses": 4,
+          "winPercentage": 55.56,
+          "setsWon": 21,
+          "setsLost": 17,
           "setDifference": 4
         },
         "graham-hoy": {
@@ -551518,14 +552333,14 @@
         },
         "rob-hall": {
           "name": "Rob Hall",
-          "played": 3,
-          "wins": 1,
+          "played": 6,
+          "wins": 4,
           "draws": 0,
           "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 3,
-          "setsLost": 6,
-          "setDifference": -3
+          "winPercentage": 66.67,
+          "setsWon": 12,
+          "setsLost": 7,
+          "setDifference": 5
         },
         "simon-milnes": {
           "name": "Simon Milnes",
@@ -551551,38 +552366,38 @@
         },
         "timothy-vaughan": {
           "name": "Timothy Vaughan",
-          "played": 6,
-          "wins": 3,
+          "played": 9,
+          "wins": 5,
           "draws": 0,
-          "losses": 3,
-          "winPercentage": 50.0,
-          "setsWon": 13,
-          "setsLost": 12,
-          "setDifference": 1
+          "losses": 4,
+          "winPercentage": 55.56,
+          "setsWon": 19,
+          "setsLost": 16,
+          "setDifference": 3
         }
       },
       "oppositionPlayers": {
         "ben-farrar": {
           "name": "Ben Farrar",
-          "played": 15,
-          "wins": 3,
+          "played": 18,
+          "wins": 5,
           "draws": 0,
-          "losses": 12,
-          "winPercentage": 20.0,
-          "setsWon": 18,
-          "setsLost": 39,
-          "setDifference": -21
+          "losses": 13,
+          "winPercentage": 27.78,
+          "setsWon": 26,
+          "setsLost": 43,
+          "setDifference": -17
         },
         "chris-freely": {
           "name": "Chris Freely",
-          "played": 34,
-          "wins": 6,
+          "played": 37,
+          "wins": 7,
           "draws": 0,
-          "losses": 28,
-          "winPercentage": 17.65,
-          "setsWon": 24,
-          "setsLost": 88,
-          "setDifference": -64
+          "losses": 30,
+          "winPercentage": 18.92,
+          "setsWon": 28,
+          "setsLost": 95,
+          "setDifference": -67
         },
         "martin-wyatt": {
           "name": "Martin Wyatt",
@@ -551608,14 +552423,14 @@
         },
         "simon_brooke": {
           "name": "Simon Brooke",
-          "played": 9,
-          "wins": 5,
+          "played": 12,
+          "wins": 8,
           "draws": 0,
           "losses": 4,
-          "winPercentage": 55.56,
-          "setsWon": 17,
+          "winPercentage": 66.67,
+          "setsWon": 26,
           "setsLost": 19,
-          "setDifference": -2
+          "setDifference": 7
         },
         "tomasz-orzechowski": {
           "name": "Tomasz Orzechowski",
@@ -551629,8 +552444,8 @@
           "setDifference": 4
         }
       },
-      "winPercentage": 26.47,
-      "setDifference": -126
+      "winPercentage": 29.73,
+      "setDifference": -116
     },
     "spin-doctors": {
       "name": "Spin Doctors",
@@ -561517,7 +562332,7 @@
     }
   },
   "provenance": {
-    "generatedAt": "2026-12-10T07:10:20.570722+00:00",
+    "generatedAt": "2026-12-10T09:39:12.520911+00:00",
     "ksbMasterDatabase": "ksb_master_database.json",
     "api": "https://eastlancstt.org.uk"
   }
