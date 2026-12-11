@@ -25,11 +25,11 @@
     "currentSeason": 2026,
     "oppositionPlayerCount": 489,
     "oppositionTeamCount": 111,
-    "ksbEncounterCount": 13564,
-    "enrichedEncounterCount": 13564,
+    "ksbEncounterCount": 13573,
+    "enrichedEncounterCount": 13573,
     "successfulApiLookupsThisRun": 0,
     "failedApiLookupsThisRun": 0,
-    "lastUpdated": "2026-12-11T03:30:02.887964+00:00"
+    "lastUpdated": "2026-12-11T15:53:44.236070+00:00"
   },
   "players": {
     "aamir-gondal": {
@@ -153871,42 +153871,70 @@
         2026
       ],
       "ksbCareer": {
-        "played": 9,
-        "wins": 4,
+        "played": 12,
+        "wins": 6,
         "draws": 0,
-        "losses": 5,
-        "winPercentage": 44.44,
-        "setsWon": 15,
-        "setsLost": 18,
-        "setDifference": -3
+        "losses": 6,
+        "winPercentage": 50.0,
+        "setsWon": 21,
+        "setsLost": 25,
+        "setDifference": -4
       },
       "ksbBySeason": {
         "2026": {
-          "played": 9,
-          "wins": 4,
+          "played": 12,
+          "wins": 6,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 44.44,
-          "setsWon": 15,
-          "setsLost": 18,
-          "setDifference": -3
+          "losses": 6,
+          "winPercentage": 50.0,
+          "setsWon": 21,
+          "setsLost": 25,
+          "setDifference": -4
         }
       },
       "ksbByTeam": {
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 9,
-          "wins": 4,
+          "played": 12,
+          "wins": 6,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 44.44,
-          "setsWon": 15,
-          "setsLost": 18,
-          "setDifference": -3
+          "losses": 6,
+          "winPercentage": 50.0,
+          "setsWon": 21,
+          "setsLost": 25,
+          "setDifference": -4
         }
       },
       "ksbEncounters": [
+        {
+          "id": 44931,
+          "season": 2026,
+          "ksbPlayer": "Andy Cretney",
+          "ksbPlayerSlug": "andy-cretney",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Gustavs Saurins",
+          "playerLeftSlug": "gustavs_saurins",
+          "playerRightName": "Andy Cretney",
+          "playerRightSlug": "andy-cretney",
+          "playerRankChangeLeft": -8,
+          "playerRankChangeRight": 12,
+          "ksbPlayerScore": 3,
+          "opponentScore": 2,
+          "resultForKSBPlayer": "W",
+          "opponent": "Gustavs Saurins",
+          "opponentSlug": "gustavs_saurins",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
         {
           "id": 44161,
           "season": 2026,
@@ -153922,6 +153950,34 @@
           "playerRightSlug": "gustavs_saurins",
           "playerRankChangeLeft": 14,
           "playerRankChangeRight": -9,
+          "ksbPlayerScore": 3,
+          "opponentScore": 2,
+          "resultForKSBPlayer": "W",
+          "opponent": "Gustavs Saurins",
+          "opponentSlug": "gustavs_saurins",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
+          "id": 44929,
+          "season": 2026,
+          "ksbPlayer": "Brian Bradshaw",
+          "ksbPlayerSlug": "brian-bradshaw",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Gustavs Saurins",
+          "playerLeftSlug": "gustavs_saurins",
+          "playerRightName": "Brian Bradshaw",
+          "playerRightSlug": "brian-bradshaw",
+          "playerRankChangeLeft": -14,
+          "playerRankChangeRight": 21,
           "ksbPlayerScore": 3,
           "opponentScore": 2,
           "resultForKSBPlayer": "W",
@@ -154093,6 +154149,34 @@
           "ksbPlayerScore": 3,
           "opponentScore": 0,
           "resultForKSBPlayer": "W",
+          "opponent": "Gustavs Saurins",
+          "opponentSlug": "gustavs_saurins",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
+        },
+        {
+          "id": 44925,
+          "season": 2026,
+          "ksbPlayer": "Simon Kavanagh",
+          "ksbPlayerSlug": "simon-kavanagh",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 0,
+          "playerLeftName": "Gustavs Saurins",
+          "playerLeftSlug": "gustavs_saurins",
+          "playerRightName": "Simon Kavanagh",
+          "playerRightSlug": "simon-kavanagh",
+          "playerRankChangeLeft": 9,
+          "playerRankChangeRight": -6,
+          "ksbPlayerScore": 0,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
           "opponent": "Gustavs Saurins",
           "opponentSlug": "gustavs_saurins",
           "fixtureKey": null,
@@ -281030,14 +281114,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 42,
+        "played": 45,
         "wins": 14,
         "draws": 0,
-        "losses": 28,
-        "winPercentage": 33.33,
-        "setsWon": 53,
-        "setsLost": 101,
-        "setDifference": -48
+        "losses": 31,
+        "winPercentage": 31.11,
+        "setsWon": 57,
+        "setsLost": 110,
+        "setDifference": -53
       },
       "ksbBySeason": {
         "2023": {
@@ -281071,14 +281155,14 @@
           "setDifference": -2
         },
         "2026": {
-          "played": 9,
+          "played": 12,
           "wins": 2,
           "draws": 0,
-          "losses": 7,
-          "winPercentage": 22.22,
-          "setsWon": 12,
-          "setsLost": 24,
-          "setDifference": -12
+          "losses": 10,
+          "winPercentage": 16.67,
+          "setsWon": 16,
+          "setsLost": 33,
+          "setDifference": -17
         }
       },
       "ksbByTeam": {
@@ -281169,14 +281253,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 9,
+          "played": 12,
           "wins": 2,
           "draws": 0,
-          "losses": 7,
-          "winPercentage": 22.22,
-          "setsWon": 12,
-          "setsLost": 24,
-          "setDifference": -12
+          "losses": 10,
+          "winPercentage": 16.67,
+          "setsWon": 16,
+          "setsLost": 33,
+          "setDifference": -17
         }
       },
       "ksbEncounters": [
@@ -281211,6 +281295,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 1541
+        },
+        {
+          "id": 44923,
+          "season": 2026,
+          "ksbPlayer": "Andy Cretney",
+          "ksbPlayerSlug": "andy-cretney",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Lee Pattison",
+          "playerLeftSlug": "lee-pattinson",
+          "playerRightName": "Andy Cretney",
+          "playerRightSlug": "andy-cretney",
+          "playerRankChangeLeft": 6,
+          "playerRankChangeRight": -4,
+          "ksbPlayerScore": 1,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Lee Pattison",
+          "opponentSlug": "lee-pattinson",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 40359,
@@ -281367,6 +281479,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 1541
+        },
+        {
+          "id": 44932,
+          "season": 2026,
+          "ksbPlayer": "Brian Bradshaw",
+          "ksbPlayerSlug": "brian-bradshaw",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 1,
+          "playerLeftName": "Lee Pattison",
+          "playerLeftSlug": "lee-pattinson",
+          "playerRightName": "Brian Bradshaw",
+          "playerRightSlug": "brian-bradshaw",
+          "playerRankChangeLeft": 5,
+          "playerRankChangeRight": -3,
+          "ksbPlayerScore": 1,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Lee Pattison",
+          "opponentSlug": "lee-pattinson",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 34693,
@@ -282271,6 +282411,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 1796
+        },
+        {
+          "id": 44927,
+          "season": 2026,
+          "ksbPlayer": "Simon Kavanagh",
+          "ksbPlayerSlug": "simon-kavanagh",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 2,
+          "playerLeftName": "Lee Pattison",
+          "playerLeftSlug": "lee-pattinson",
+          "playerRightName": "Simon Kavanagh",
+          "playerRightSlug": "simon-kavanagh",
+          "playerRankChangeLeft": 5,
+          "playerRankChangeRight": -3,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Lee Pattison",
+          "opponentSlug": "lee-pattinson",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 40433,
@@ -339216,14 +339384,14 @@
         2026
       ],
       "ksbCareer": {
-        "played": 39,
-        "wins": 18,
+        "played": 42,
+        "wins": 20,
         "draws": 0,
-        "losses": 21,
-        "winPercentage": 46.15,
-        "setsWon": 68,
-        "setsLost": 75,
-        "setDifference": -7
+        "losses": 22,
+        "winPercentage": 47.62,
+        "setsWon": 76,
+        "setsLost": 80,
+        "setDifference": -4
       },
       "ksbBySeason": {
         "2023": {
@@ -339257,14 +339425,14 @@
           "setDifference": 2
         },
         "2026": {
-          "played": 6,
-          "wins": 1,
+          "played": 9,
+          "wins": 3,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 16.67,
-          "setsWon": 7,
-          "setsLost": 16,
-          "setDifference": -9
+          "losses": 6,
+          "winPercentage": 33.33,
+          "setsWon": 15,
+          "setsLost": 21,
+          "setDifference": -6
         }
       },
       "ksbByTeam": {
@@ -339343,14 +339511,14 @@
         "unknown": {
           "name": "unknown",
           "slug": "unknown",
-          "played": 6,
-          "wins": 1,
+          "played": 9,
+          "wins": 3,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 16.67,
-          "setsWon": 7,
-          "setsLost": 16,
-          "setDifference": -9
+          "losses": 6,
+          "winPercentage": 33.33,
+          "setsWon": 15,
+          "setsLost": 21,
+          "setDifference": -6
         }
       },
       "ksbEncounters": [
@@ -339385,6 +339553,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 1444
+        },
+        {
+          "id": 44926,
+          "season": 2026,
+          "ksbPlayer": "Andy Cretney",
+          "ksbPlayerSlug": "andy-cretney",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 2,
+          "scoreRight": 3,
+          "playerLeftName": "Mick Swindells",
+          "playerLeftSlug": "mick-swindells",
+          "playerRightName": "Andy Cretney",
+          "playerRightSlug": "andy-cretney",
+          "playerRankChangeLeft": -8,
+          "playerRankChangeRight": 12,
+          "ksbPlayerScore": 3,
+          "opponentScore": 2,
+          "resultForKSBPlayer": "W",
+          "opponent": "Mick Swindells",
+          "opponentSlug": "mick-swindells",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 44155,
@@ -339509,6 +339705,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 1444
+        },
+        {
+          "id": 44924,
+          "season": 2026,
+          "ksbPlayer": "Brian Bradshaw",
+          "ksbPlayerSlug": "brian-bradshaw",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 0,
+          "scoreRight": 3,
+          "playerLeftName": "Mick Swindells",
+          "playerLeftSlug": "mick-swindells",
+          "playerRightName": "Brian Bradshaw",
+          "playerRightSlug": "brian-bradshaw",
+          "playerRankChangeLeft": -14,
+          "playerRankChangeRight": 21,
+          "ksbPlayerScore": 3,
+          "opponentScore": 0,
+          "resultForKSBPlayer": "W",
+          "opponent": "Mick Swindells",
+          "opponentSlug": "mick-swindells",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 36953,
@@ -340265,6 +340489,34 @@
           },
           "opponentDivision": null,
           "opponentRank": 1595
+        },
+        {
+          "id": 44930,
+          "season": 2026,
+          "ksbPlayer": "Simon Kavanagh",
+          "ksbPlayerSlug": "simon-kavanagh",
+          "ksbTeam": null,
+          "ksbTeamSlug": null,
+          "scoreLeft": 3,
+          "scoreRight": 2,
+          "playerLeftName": "Mick Swindells",
+          "playerLeftSlug": "mick-swindells",
+          "playerRightName": "Simon Kavanagh",
+          "playerRightSlug": "simon-kavanagh",
+          "playerRankChangeLeft": 9,
+          "playerRankChangeRight": -6,
+          "ksbPlayerScore": 2,
+          "opponentScore": 3,
+          "resultForKSBPlayer": "L",
+          "opponent": "Mick Swindells",
+          "opponentSlug": "mick-swindells",
+          "fixtureKey": null,
+          "opponentTeam": {
+            "name": "Burnley Hornets",
+            "slug": "burnley-hornets"
+          },
+          "opponentDivision": null,
+          "opponentRank": null
         },
         {
           "id": 32711,
@@ -529826,24 +530078,24 @@
         "2023": 60,
         "2024": 36,
         "2025": 48,
-        "2026": 24
+        "2026": 33
       },
-      "played": 168,
-      "wins": 76,
+      "played": 177,
+      "wins": 80,
       "draws": 0,
-      "losses": 92,
-      "setsWon": 275,
-      "setsLost": 337,
+      "losses": 97,
+      "setsWon": 293,
+      "setsLost": 358,
       "ksbPlayers": {
         "andy-cretney": {
           "name": "Andy Cretney",
-          "played": 3,
-          "wins": 0,
+          "played": 6,
+          "wins": 2,
           "draws": 0,
-          "losses": 3,
-          "winPercentage": 0.0,
-          "setsWon": 0,
-          "setsLost": 9,
+          "losses": 4,
+          "winPercentage": 33.33,
+          "setsWon": 7,
+          "setsLost": 16,
           "setDifference": -9
         },
         "barry-hall": {
@@ -529870,14 +530122,14 @@
         },
         "brian-bradshaw": {
           "name": "Brian Bradshaw",
-          "played": 9,
-          "wins": 4,
+          "played": 12,
+          "wins": 6,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 44.44,
-          "setsWon": 14,
-          "setsLost": 19,
-          "setDifference": -5
+          "losses": 6,
+          "winPercentage": 50.0,
+          "setsWon": 21,
+          "setsLost": 24,
+          "setDifference": -3
         },
         "chloe-smith": {
           "name": "Chloe Smith",
@@ -530112,14 +530364,14 @@
         },
         "simon-kavanagh": {
           "name": "Simon Kavanagh",
-          "played": 3,
+          "played": 6,
           "wins": 1,
           "draws": 0,
-          "losses": 2,
-          "winPercentage": 33.33,
-          "setsWon": 3,
-          "setsLost": 7,
-          "setDifference": -4
+          "losses": 5,
+          "winPercentage": 16.67,
+          "setsWon": 7,
+          "setsLost": 16,
+          "setDifference": -9
         },
         "simon-milnes": {
           "name": "Simon Milnes",
@@ -530224,14 +530476,14 @@
         },
         "gustavs_saurins": {
           "name": "Gustavs Saurins",
-          "played": 9,
-          "wins": 4,
+          "played": 12,
+          "wins": 6,
           "draws": 0,
-          "losses": 5,
-          "winPercentage": 44.44,
-          "setsWon": 15,
-          "setsLost": 18,
-          "setDifference": -3
+          "losses": 6,
+          "winPercentage": 50.0,
+          "setsWon": 21,
+          "setsLost": 25,
+          "setDifference": -4
         },
         "keith-cocker": {
           "name": "Keith Cocker",
@@ -530246,14 +530498,14 @@
         },
         "lee-pattinson": {
           "name": "Lee Pattison",
-          "played": 36,
+          "played": 39,
           "wins": 13,
           "draws": 0,
-          "losses": 23,
-          "winPercentage": 36.11,
-          "setsWon": 47,
-          "setsLost": 84,
-          "setDifference": -37
+          "losses": 26,
+          "winPercentage": 33.33,
+          "setsWon": 51,
+          "setsLost": 93,
+          "setDifference": -42
         },
         "mark-rawson": {
           "name": "Mark Rawson",
@@ -530279,14 +530531,14 @@
         },
         "mick-swindells": {
           "name": "Mick Swindells",
-          "played": 39,
-          "wins": 18,
+          "played": 42,
+          "wins": 20,
           "draws": 0,
-          "losses": 21,
-          "winPercentage": 46.15,
-          "setsWon": 68,
-          "setsLost": 75,
-          "setDifference": -7
+          "losses": 22,
+          "winPercentage": 47.62,
+          "setsWon": 76,
+          "setsLost": 80,
+          "setDifference": -4
         },
         "shamir-bose": {
           "name": "Shamir Bose",
@@ -530311,8 +530563,8 @@
           "setDifference": 16
         }
       },
-      "winPercentage": 45.24,
-      "setDifference": -62
+      "winPercentage": 45.2,
+      "setDifference": -65
     },
     "burnley-scorpions": {
       "name": "Burnley Scorpions",
@@ -564036,7 +564288,7 @@
     }
   },
   "provenance": {
-    "generatedAt": "2026-12-11T03:30:02.888134+00:00",
+    "generatedAt": "2026-12-11T15:53:44.236267+00:00",
     "ksbMasterDatabase": "ksb_master_database.json",
     "api": "https://eastlancstt.org.uk"
   }
