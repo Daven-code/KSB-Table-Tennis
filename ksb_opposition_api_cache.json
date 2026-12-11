@@ -7014,5 +7014,9 @@
   "2026:simon-pritchard": {
     "url": "https://eastlancstt.org.uk/api/result/2026/player/simon-pritchard",
     "status": "success"
+  },
+  "2026:huzaifah-bandarkar": {
+    "url": "https://eastlancstt.org.uk/api/result/2026/player/huzaifah-bandarkar",
+    "status": "success"
   }
 }
