@@ -23,7 +23,7 @@
     "currentSeason": 2026,
     "historicalPlayerCount": 138,
     "generatedAt": "2026-09-06T13:18:20.772313+00:00",
-    "lastUpdated": "2026-12-17T07:49:43.543451+00:00",
+    "lastUpdated": "2026-12-17T09:51:40.676134+00:00",
     "livePlayerCount": 70,
     "liveEncounterCount": 1155
   },
@@ -33325,7 +33325,7 @@
   "currentSeason": {
     "season": 2026,
     "status": "live",
-    "lastUpdated": "2026-12-17T07:49:42.411521+00:00",
+    "lastUpdated": "2026-12-17T09:51:39.554300+00:00",
     "teams": {
       "ksb-a": {
         "source": "https://eastlancstt.org.uk/api/result/2026/team/ksb-a",
@@ -107871,6 +107871,15 @@
         },
         {
           "p": 4,
+          "t": "Whalley Eagles",
+          "w": 7,
+          "d": 0,
+          "l": 3,
+          "pl": 10,
+          "pts": 197
+        },
+        {
+          "p": 5,
           "t": "Gladiators",
           "w": 6,
           "d": 0,
@@ -107879,22 +107888,13 @@
           "pts": 190
         },
         {
-          "p": 5,
+          "p": 6,
           "t": "Rovers",
           "w": 5,
           "d": 0,
           "l": 5,
           "pl": 10,
           "pts": 178
-        },
-        {
-          "p": 6,
-          "t": "Whalley Eagles",
-          "w": 6,
-          "d": 0,
-          "l": 3,
-          "pl": 9,
-          "pts": 176
         },
         {
           "p": 7,
@@ -107928,9 +107928,9 @@
           "t": "Whalley Kestrels",
           "w": 0,
           "d": 0,
-          "l": 8,
-          "pl": 8,
-          "pts": 108
+          "l": 9,
+          "pl": 9,
+          "pts": 126
         }
       ],
       "first": [
