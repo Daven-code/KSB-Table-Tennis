@@ -29,7 +29,7 @@
     "enrichedEncounterCount": 13573,
     "successfulApiLookupsThisRun": 0,
     "failedApiLookupsThisRun": 0,
-    "lastUpdated": "2026-12-23T20:16:27.218398+00:00"
+    "lastUpdated": "2026-12-23T22:01:15.870160+00:00"
   },
   "players": {
     "aamir-gondal": {
@@ -564288,7 +564288,7 @@
     }
   },
   "provenance": {
-    "generatedAt": "2026-12-23T20:16:27.218541+00:00",
+    "generatedAt": "2026-12-23T22:01:15.870383+00:00",
     "ksbMasterDatabase": "ksb_master_database.json",
     "api": "https://eastlancstt.org.uk"
   }
