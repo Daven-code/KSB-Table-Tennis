@@ -23,7 +23,7 @@
     "currentSeason": 2026,
     "historicalPlayerCount": 138,
     "generatedAt": "2026-09-06T13:18:20.772313+00:00",
-    "lastUpdated": "2026-12-29T14:01:55.820454+00:00",
+    "lastUpdated": "2026-12-29T18:02:13.593603+00:00",
     "livePlayerCount": 70,
     "liveEncounterCount": 1155
   },
@@ -33325,7 +33325,7 @@
   "currentSeason": {
     "season": 2026,
     "status": "live",
-    "lastUpdated": "2026-12-29T14:01:54.365034+00:00",
+    "lastUpdated": "2026-12-29T18:02:12.235809+00:00",
     "teams": {
       "ksb-a": {
         "source": "https://eastlancstt.org.uk/api/result/2026/team/ksb-a",
